@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tipologie supportate e limiti — Calcolatrice metacognitiva per equazioni</title>
+<meta name="description" content="Guida inclusiva alle equazioni e ai sistemi disponibili e non ancora supportati dal widget.">
+<style>
+@font-face { font-family: OpenDyslexic; src: url('../public/fonts/OpenDyslexic-Regular.ttf'); font-weight:400; }
+@font-face { font-family: OpenDyslexic; src: url('../public/fonts/OpenDyslexic-Bold.ttf'); font-weight:700; }
+@page { size:A4; margin:18mm 19mm 20mm; @bottom-center { content: 'Pagina ' counter(page) ' di ' counter(pages); font: 9pt OpenDyslexic; color:#4e3328; } }
+* { box-sizing:border-box; }
+html { color:#17120e; font-family:OpenDyslexic, sans-serif; }
+body { margin:0; font-size:13pt; line-height:1.52; }
+h1,h2,h3 { color:#783819; line-height:1.3; break-after:avoid; }
+h1 { text-align:center; font-size:19pt; margin:0 0 5mm; }
+h2 { font-size:16pt; margin:0 0 5mm; }
+h3 { font-size:13pt; margin:4mm 0 1.5mm; }
+p { margin:0 0 3.1mm; }
+ul,ol { padding-left:7mm; margin:2mm 0 4mm; }
+li { padding-left:1mm; margin-bottom:2.6mm; }
+a { color:#683113; text-decoration:underline; text-underline-offset:2px; }
+section.page { break-before:page; }
+section.page:first-of-type { break-before:auto; }
+.box { background:#fbf4e6; border:1px solid #dacbb6; border-radius:3mm; padding:3.5mm 4.5mm; margin:3mm 0; break-inside:avoid; }
+.example { color:#1a1a1a; background:#fff; border-left:2mm solid #91624b; padding:2mm 3mm; margin:2mm 0 4mm; overflow-wrap:anywhere; }
+.example-label { font-weight:700; color:#783819; }
+.small { font-size:10pt; color:#493b31; }
+nav ul { list-style:none; padding:0; }
+nav li { margin-bottom:3mm; }
+/* Il numero segue automaticamente la destinazione del collegamento nel PDF. */
+nav a::after { content: ' — pagina ' target-counter(attr(href), page); }
+</style>
+</head>
+<body>
+<section class="page" aria-labelledby="titolo">
+<h1 id="titolo">TIPOLOGIE SUPPORTATE<br>E LIMITI</h1>
+<p style="text-align:center">Calcolatrice metacognitiva per equazioni</p>
+<p class="small" style="text-align:center">Guida riferita al percorso numerico aggiornato al 25 novembre 2026</p>
+<div class="box">
+<p>Questa guida descrive il percorso con box di calcolo progressivi, senza domande a risposta multipla né verifiche finali. L’app conserva i controlli esatti e le condizioni di esistenza.</p>
+<p>La copertura è parziale: l’app non risolve ogni equazione possibile. Alcune forme del motore precedente non hanno ancora una guida numerica completa. Per l’uso a scuola è utile il controllo dell’insegnante.</p>
+</div>
+<nav aria-label="Indice della guida">
+<h2>INDICE</h2>
+<ul>
+<li><a href="#inizio">1. Come inserire un esercizio</a></li>
+<li><a href="#reali">2. Equazioni nei numeri reali</a></li>
+<li><a href="#parametri">3. Equazioni e funzioni con parametri</a></li>
+<li><a href="#sistemi">4. Sistemi di equazioni</a></li>
+<li><a href="#complessi">5. Numeri complessi e gradi superiori</a></li>
+<li><a href="#limiti">6. Forme non ancora supportate</a></li>
+</ul>
+</nav>
+</section>
+<section class="page" aria-labelledby="inizio">
+<h2 id="inizio">1. COME INSERIRE UN ESERCIZIO</h2>
+<p>Puoi scrivere con la tastiera o la lavagna, usare una foto oppure dettare. Controlla sempre la trascrizione prima di continuare.</p>
+<div class="box"><p>La foto di un sistema può essere riconosciuta come più righe. Se la lettura è incerta, correggila con la matita: il riconoscimento non è infallibile.</p></div>
+<p>Per un sistema, separa ogni equazione con il punto e virgola. Per esempio:</p>
+<p class="example">x+2y=0; x-y=-1</p>
+<p>La graffa viene mostrata automaticamente. Il punto e virgola serve a distinguere le equazioni.</p>
+<p>Usa il segno uguale tra i membri. Il simbolo <strong>^</strong> indica una potenza, <strong>*</strong> una moltiplicazione e <strong>/</strong> una divisione.</p>
+<p>Scegli <strong>REALI</strong> oppure <strong>COMPLESSI</strong> prima di costruire l’esercizio. Per discutere parametri letterali il percorso a soli calcoli numerici non è ancora disponibile.</p>
+</section>
+<section class="page" aria-labelledby="reali">
+<h2 id="reali">2. EQUAZIONI NEI NUMERI REALI</h2>
+<h3>Polinomi e frazioni</h3>
+<p>Sono disponibili esempi di primo e secondo grado, biquadratiche, trinomie o binomie (anche con radici reali esatte di indice superiore a 2) e alcune forme polinomiali scomponibili. In alcuni casi le radici reali sono indicate mediante intervalli esatti.</p>
+<p>Coefficienti troppo grandi, troppe prove e forme senza una progressione numerica verificabile possono essere rifiutati.</p>
+<p>Per alcune equazioni fratte si conservano le condizioni di esistenza dei denominatori originali, incluse forme riconducibili mediante sostituzione di potenza t=x^k o t=(a*x+b)^k, come 1/(5-x^4)+1/(x^4-3)=2.</p>
+<h3>Radici e valori assoluti</h3>
+<p>Si affrontano alcune radici isolate, alcune combinazioni lineari di due radici quadrate, alcune equazioni irrazionali e fratte riconducibili per sostituzione (anche con esponenti negativi o frazionari, come (sqrt(x)+2)/(x^(-1)+1)=sqrt(x)) e alcuni valori assoluti. Nei casi previsti gli indici interi vanno da −99 a −1 e da 1 a 99; lo zero è escluso.</p>
+<h3>Funzioni</h3>
+<p>Sono disponibili esponenziali (basi commensurabili, base e, sostituzioni e forme logaritmiche esatte, es. 4^x=8, e^(2*x)-3*e^x+2=0) e logaritmi (proprietà nella stessa base, cambi di base interi e sostituzioni, es. log2(x-1)+log2(x+1)=3, log2(x)+log4(x)=3).</p>
+<p>In goniometria (radianti) sono guidate forme con angoli notevoli e fasi in pi, sostituzioni, omogenee, angolo aggiunto, duplicazione e confronto, es. sin(2*x+pi/3)=1/2 e sqrt(3)*sin(x)+cos(x)=1.</p>
+<div class="box"><p>Il motore controlla le condizioni di esistenza. Non tutte le soluzioni sono espresse con una formula elementare.</p></div>
+</section>
+<section class="page" aria-labelledby="parametri">
+<h2 id="parametri">3. EQUAZIONI E FUNZIONI CON PARAMETRI</h2>
+<p>Un parametro è una lettera che può assumere valori diversi. La sua discussione richiede anche passaggi simbolici e non è ancora disponibile nel nuovo percorso a soli calcoli numerici.</p>
+<p class="example"><span class="example-label">Esempi non ancora disponibili con parametri:</span><br>a*x^2+b*x+c=0<br>sin(a*x+b)=c<br>sqrt(a*x+b)=c</p>
+<div class="box"><p>Puoi sostituire ai parametri valori numerici e riprovare. L’app verifica se la nuova equazione appartiene alle forme che riesce a guidare.</p></div>
+<p>Non tutti i valori o le combinazioni danno luogo a un percorso disponibile: chiedi aiuto all’insegnante.</p>
+</section>
+<section class="page" aria-labelledby="sistemi">
+<h2 id="sistemi">4. SISTEMI DI EQUAZIONI</h2>
+<h3>Sistemi lineari</h3>
+<p>Alcuni sistemi a coefficienti numerici, con fino a tre incognite tra x, y e z, si possono risolvere con eliminazioni graduali e controlli interni. I casi con incognite libere o parametri richiedono passaggi simbolici e possono essere rifiutati.</p>
+<p class="example">x+y+z=3; x-y=1; z=0</p>
+<h3>Alcuni sistemi non lineari</h3>
+<p>Sono disponibili alcune forme quadratiche numeriche in x e y quando tutti i rami possono essere calcolati e controllati esattamente. Non tutti i casi sono disponibili.</p>
+<p>In tre incognite sono disponibili alcuni sistemi con tre equazioni: due righe devono isolare y e z come polinomi di x, con coefficienti numerici non nulli.</p>
+<p class="example">x^2+y^2+z^2=3; y=x; z=x</p>
+<div class="box"><p>Per questa sottoclasse i coefficienti sono razionali, non parametrici. La sostituzione deve produrre un’equazione di grado al massimo 8 che il motore riesca a verificare.</p></div>
+</section>
+<section class="page" aria-labelledby="complessi">
+<h2 id="complessi">5. NUMERI COMPLESSI E GRADI SUPERIORI</h2>
+<p>Selezionando COMPLESSI si usa la lettera i per l’unità immaginaria e conj(x) per il coniugato complesso.</p>
+<p>Sono disponibili equazioni di primo e secondo grado (anche a coefficienti complessi razionali, come z^2-(3+i)*z+(2+i)=0 o x^2+2*conj(x)=0), trinomie, biquadratiche e polinomi scomponibili.</p>
+<h3>Binomi e gradi superiori</h3>
+<p>Nel percorso numerico sono disponibili i binomi complessi di grado da 3 a 12, anche traslati o fratti con esclusione delle radici vietate dalle C.E., in forma algebrica esatta o trigonometrica di De Moivre.</p>
+<p class="example"><span class="example-label">Esempi disponibili in COMPLESSI:</span><br>x^3+8=0<br>x^4+4=0<br>(x^3-1)/(x-1)=0<br>x^5-32=0</p>
+<div class="box"><p>La modalità COMPLESSI non comprende i parametri letterali (come a*x^5+b=0), tutti i polinomi irriducibili generali o tutti i sistemi non lineari.</p></div>
+</section>
+<section class="page" aria-labelledby="limiti">
+<h2 id="limiti">6. FORME NON ANCORA SUPPORTATE</h2>
+<p>Per esempio, non sono garantite:</p>
+<ul>
+<li>tutte le equazioni con funzioni non isolate o annidate e tutti gli argomenti non lineari;</li>
+<li>i sistemi non lineari generali in tre incognite o con più di quattro equazioni;</li>
+<li>la discussione di parametri letterali e di sistemi con incognite libere;</li>
+<li>alcune forme con funzioni inverse non notevoli, coefficienti complessi irrazionali generici, radicali annidati o denominatori non riducibili;</li>
+<li>polinomi complessi di grado superiore non riconducibili a binomi, trinomie o scomposizioni razionali;</li>
+<li>forme trascendenti miste come sin(x)=x oppure x^x=2.</li>
+</ul>
+<p>Se un caso non è verificabile, l’app deve fermarsi e mostrare un messaggio: non deve inventare una soluzione.</p>
+<div class="box"><p>Ricorda: controlla la lettura di foto, scrittura e voce. Puoi correggere il testo e chiedere aiuto all’insegnante.</p></div>
+<p class="small">Per i dettagli tecnici, consulta la documentazione della versione dell’app. Questa guida non sostituisce la verifica didattica.</p>
+</section>
+</body>
+</html>
+

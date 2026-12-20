@@ -1,0 +1,21 @@
+# Blueprint per Render: solo il Web Service, senza migrazioni automatiche.
+# Creare prima un database PostgreSQL separato e applicare le migrazioni come in RENDER.md.
+services:
+  - type: web
+    name: widget-metacognitivo-equazioni
+    runtime: node
+    buildCommand: corepack pnpm install --frozen-lockfile --prod=false && corepack pnpm build:render
+    startCommand: node .output/server/index.mjs
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 22.23.4
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: BETTER_AUTH_SECRET
+        sync: false
+      - key: EASY_PEASY_API_KEY
+        sync: false
+

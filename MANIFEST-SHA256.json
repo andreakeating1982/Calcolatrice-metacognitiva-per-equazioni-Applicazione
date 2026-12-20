@@ -1,0 +1,2827 @@
+{
+  "format": 1,
+  "created_at_utc": "2026-12-20T08:26:15.554081+00:00",
+  "source_commit": "1b6c0905556f578011609c48aad27c7484767590",
+  "production_deployment": 10140,
+  "archive_prefix": "widget-metacognitivo-equazioni",
+  "note": "Files are taken from source_commit. production_deployment is a supplied historical reference, not proof that this commit was deployed; compare the application files with the published baseline. The manifest lists all payload files except itself; no credentials or runtime data.",
+  "excluded_tracked_files": [],
+  "excluded_untracked_categories": [
+    ".cache",
+    ".env* (except empty .env.example)",
+    ".git",
+    ".nitro",
+    ".output",
+    ".tanstack",
+    ".venv",
+    ".wrangler",
+    "__pycache__",
+    "data",
+    "dist",
+    "node_modules",
+    "shared/env.generated.ts",
+    "uploads"
+  ],
+  "files": [
+    {
+      "path": ".env.example",
+      "size": 1422,
+      "sha256": "89d9b5b0d16cdb47d56255c1093da9d66ab6d0c0e6567e0fa8401e6d08cde2b2"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 840,
+      "sha256": "1548eb51bc8fda890f9285e8e434b9c4b7717bd9bf7bf0712d78197665674883"
+    },
+    {
+      "path": ".gitignore",
+      "size": 265,
+      "sha256": "70ed0fdf55f935a33a5a91fa80c9ee9213ceeda8ee831ba4ae8a2113eebc59db"
+    },
+    {
+      "path": ".prettierignore",
+      "size": 310,
+      "sha256": "17f593918ed38aec9deac4301d519a4349172c649d1849ce17190cedbde33228"
+    },
+    {
+      "path": ".prettierrc",
+      "size": 310,
+      "sha256": "087532218269eb851c22dcc3d5234ea46bfa513b494a3d7b167b1c1f48c410c5"
+    },
+    {
+      "path": "ACCESSIBILITA.md",
+      "size": 16806,
+      "sha256": "4b2849b90875fca8db02614bc5133318284ab5ec6583b662ea52d993cfda0432"
+    },
+    {
+      "path": "ADATTARE.md",
+      "size": 7767,
+      "sha256": "acc9a07b06490fd71a76248247239041f0c66ac525b5fd61fef2b4d38b6f804c"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 28465,
+      "sha256": "b9e8b626248f61e786ee704de3acdc4b6558c7b8a847dae18558d0ca10484924"
+    },
+    {
+      "path": "COPERTURA-EQUAZIONI.md",
+      "size": 51863,
+      "sha256": "b09045c5649d3285e540dc0e40fcc73a2dafba729925c23a6ddcccfa47321a19"
+    },
+    {
+      "path": "FILOSOFIA-DSA.md",
+      "size": 5137,
+      "sha256": "3dcbcdc9f651dd6cbe51e57da807182a0e3f6f9b390cf7483a58a242f9c6606c"
+    },
+    {
+      "path": "PROMPT_IA.md",
+      "size": 4760,
+      "sha256": "323deb3e5e87b048c656d1a5dc3b5e1e55019384cf13ce2ffd9b1e4d388d964d"
+    },
+    {
+      "path": "README.md",
+      "size": 65790,
+      "sha256": "48185d12c30a993115c36b9384569cccb544bf6a81c465155207062feba01b4e"
+    },
+    {
+      "path": "REBUILD.md",
+      "size": 11865,
+      "sha256": "1c5630b31ea850818e00cc5764f8a16a15ed844215d0ed0e21f6a8533bf70953"
+    },
+    {
+      "path": "RENDER.md",
+      "size": 9240,
+      "sha256": "f6136bf7a8457b1afc2bf7b5680301ff229e5b2a5c8e9973e4122a079bf8b91a"
+    },
+    {
+      "path": "components.json",
+      "size": 382,
+      "sha256": "28c3de38907b248a5be53d92704979a7edeb98d5ef9e35e61463a66346d53f72"
+    },
+    {
+      "path": "cornice-dinamica/CORNICE-PORTABILITA-IA.md",
+      "size": 12078,
+      "sha256": "5e6c8c6feff411f59b9797493765dcb5b30d49e61d24bf0fea0c4a5d9b854cf5"
+    },
+    {
+      "path": "cornice-dinamica/README.md",
+      "size": 7376,
+      "sha256": "bdc2c814726874a7ed52ac602d4241f319bac0630dbbc0077f1f5b43e8b17031"
+    },
+    {
+      "path": "cornice-dinamica/embed-equazioni-dedicata.html",
+      "size": 24279,
+      "sha256": "26c5f6939a5a3de07b6e2923c54cec7d9330fdee32b3e7e5e9ed0f04a4bcee50"
+    },
+    {
+      "path": "cornice-dinamica/embed-equazioni-template.html",
+      "size": 32759,
+      "sha256": "228b471d1fac39eb5177e3b834385c7a03f94ab526771f2a57666e7acb324c93"
+    },
+    {
+      "path": "cornice-dinamica/embed-proporzioni-dedicata.html",
+      "size": 27532,
+      "sha256": "83347aec79e6c182bc8c10c9bee6d76830c2a4c9340c5a4185318c0cb94a50b7"
+    },
+    {
+      "path": "cornice-dinamica/genera-cornice.py",
+      "size": 32121,
+      "sha256": "a032eeb7d9c3ec5f05f3bbce59e350f470f196e503793741b98618e773d18d46"
+    },
+    {
+      "path": "cornice-dinamica/test_genera_cornice.py",
+      "size": 12032,
+      "sha256": "eb8f861123602a30ae0637db3fd1e10fcac4246492bb5924374a5451bfe22594"
+    },
+    {
+      "path": "design.md",
+      "size": 24843,
+      "sha256": "ab1a2eacc9213869473e4ba9310dc2efc9aa67588677ea425496b67a8ec32ec8"
+    },
+    {
+      "path": "docs/GUIDA-CLONAZIONE-PROBLEMI.md",
+      "size": 14266,
+      "sha256": "c0280b523b5cb48c5dfd82c051c64f28aa35440b213ed1102dfd827461d6026d"
+    },
+    {
+      "path": "docs/guida-notazioni-matematiche.html",
+      "size": 11472,
+      "sha256": "a10bea93d2b877ea42cc6840604a38e4025449d5324c6f4e8d9f74a7c9fa7543"
+    },
+    {
+      "path": "docs/tipologie-supportate.html",
+      "size": 9952,
+      "sha256": "3373d3b7aaea1f9c2e8cdfcbe785c7b67b5adb34cda7ba8ea70486ab414a3ea1"
+    },
+    {
+      "path": "drizzle.config.ts",
+      "size": 381,
+      "sha256": "74ee7c7a1f25e544cb878630bedb0ab74b47d335228e2a5bffdc73a53c1dd316"
+    },
+    {
+      "path": "drizzle/0000_outgoing_maginty.sql",
+      "size": 1793,
+      "sha256": "d3278d055e14c51fd06121a421283c32074273307ea44154fb8f77df114c129b"
+    },
+    {
+      "path": "drizzle/0001_adorable_loa.sql",
+      "size": 224,
+      "sha256": "35977ea06b453a276e201f1e0ac6d56f057fe5f739630824c02e1484959fcf0b"
+    },
+    {
+      "path": "drizzle/meta/0000_snapshot.json",
+      "size": 8119,
+      "sha256": "6e24abd2e6f4fcbf762ffb05babf1ff4411150897358e451bd925f254635ce45"
+    },
+    {
+      "path": "drizzle/meta/0001_snapshot.json",
+      "size": 9055,
+      "sha256": "1bd2854cf3e3f53a2177526436330fabcf665be1d20ee3c4c339b51db3a59103"
+    },
+    {
+      "path": "drizzle/meta/_journal.json",
+      "size": 350,
+      "sha256": "fd4d2fca014bd59079b3c7420742609b0b6a632217d4d25a4862d2c136ad78e0"
+    },
+    {
+      "path": "package.json",
+      "size": 6420,
+      "sha256": "99ee49ef84a6944facdd554b4009b9fc809be675d5c8c8f0c814efbd5e9a8209"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "size": 233580,
+      "sha256": "45a1c7578fc920d644258f28d711027274bdeba05207f968e77b892c40ee62a7"
+    },
+    {
+      "path": "public/_headers",
+      "size": 82,
+      "sha256": "f5e09d27e9c17a3e04c15842d99075be979e7b62b2e9a2acec61d41e6b40117c"
+    },
+    {
+      "path": "public/favicon.svg",
+      "size": 116,
+      "sha256": "56f344ff283acad1fe6c6d97dcd3a6b68ccfa4c69f6d09b4e416264efead3598"
+    },
+    {
+      "path": "public/fonts/OFL-OpenDyslexic.txt",
+      "size": 4453,
+      "sha256": "caafcccfb70fc72458fcbda812ec8f0a06cb300cbabb87eabbb30b946124394b"
+    },
+    {
+      "path": "public/fonts/OpenDyslexic-Bold-v2.woff2",
+      "size": 41344,
+      "sha256": "c7e66ec88f44e5b29dd005c50b7422f5298ed20b3f141f8e884271d186a16e5b"
+    },
+    {
+      "path": "public/fonts/OpenDyslexic-Bold.otf",
+      "size": 48832,
+      "sha256": "8cd3dc316f3567a28c732f71629cb40ab58b6c7351560960bf4af1ffa8450185"
+    },
+    {
+      "path": "public/fonts/OpenDyslexic-Bold.ttf",
+      "size": 142508,
+      "sha256": "ffdbc5e2e454f6d9e1d0fc581995ef23f608cc5a2c92dc9ecae3d723547cedc7"
+    },
+    {
+      "path": "public/fonts/OpenDyslexic-Bold.woff2",
+      "size": 41344,
+      "sha256": "c7e66ec88f44e5b29dd005c50b7422f5298ed20b3f141f8e884271d186a16e5b"
+    },
+    {
+      "path": "public/fonts/OpenDyslexic-Italic.otf",
+      "size": 71120,
+      "sha256": "6abd13b9690e8140655fcda16f7a3d2a1fc1f5a4da61895cce7bed9eb774a1af"
+    },
+    {
+      "path": "public/fonts/OpenDyslexic-Regular-v2.woff2",
+      "size": 39912,
+      "sha256": "2ebd6cbe970e7fae3451bf236fc5b33bef133152f392ec2dfe0a9095ba6cffd0"
+    },
+    {
+      "path": "public/fonts/OpenDyslexic-Regular.ttf",
+      "size": 138312,
+      "sha256": "9e397e67a856cbe4caa5ff5ae8670a1ffe3d67d2591d69a1162556f01bb5ac6b"
+    },
+    {
+      "path": "public/fonts/OpenDyslexic-Regular.woff2",
+      "size": 39912,
+      "sha256": "2ebd6cbe970e7fae3451bf236fc5b33bef133152f392ec2dfe0a9095ba6cffd0"
+    },
+    {
+      "path": "public/guida-notazioni-matematiche.pdf",
+      "size": 41418,
+      "sha256": "722b8b2fc477589a39537c857606d6d4bfef8797e6d9d7bc23330d514758e838"
+    },
+    {
+      "path": "public/katex/LICENSE",
+      "size": 1107,
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_AMS-Regular.ttf",
+      "size": 63632,
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_AMS-Regular.woff",
+      "size": 33516,
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_AMS-Regular.woff2",
+      "size": 28076,
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Caligraphic-Bold.ttf",
+      "size": 12368,
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Caligraphic-Bold.woff",
+      "size": 7716,
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Caligraphic-Bold.woff2",
+      "size": 6912,
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Caligraphic-Regular.ttf",
+      "size": 12344,
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Caligraphic-Regular.woff",
+      "size": 7656,
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Caligraphic-Regular.woff2",
+      "size": 6908,
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Fraktur-Bold.ttf",
+      "size": 19584,
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Fraktur-Bold.woff",
+      "size": 13296,
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Fraktur-Bold.woff2",
+      "size": 11348,
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Fraktur-Regular.ttf",
+      "size": 19572,
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Fraktur-Regular.woff",
+      "size": 13208,
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Fraktur-Regular.woff2",
+      "size": 11316,
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-Bold.ttf",
+      "size": 51336,
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-Bold.woff",
+      "size": 29912,
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-Bold.woff2",
+      "size": 25324,
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-BoldItalic.ttf",
+      "size": 32968,
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-BoldItalic.woff",
+      "size": 19412,
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-BoldItalic.woff2",
+      "size": 16780,
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-Italic.ttf",
+      "size": 33580,
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-Italic.woff",
+      "size": 19676,
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-Italic.woff2",
+      "size": 16988,
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-Regular.ttf",
+      "size": 53580,
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-Regular.woff",
+      "size": 30772,
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Main-Regular.woff2",
+      "size": 26272,
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Math-BoldItalic.ttf",
+      "size": 31196,
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Math-BoldItalic.woff",
+      "size": 18668,
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Math-BoldItalic.woff2",
+      "size": 16400,
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Math-Italic.ttf",
+      "size": 31308,
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Math-Italic.woff",
+      "size": 18748,
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Math-Italic.woff2",
+      "size": 16440,
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_SansSerif-Bold.ttf",
+      "size": 24504,
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_SansSerif-Bold.woff",
+      "size": 14408,
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_SansSerif-Bold.woff2",
+      "size": 12216,
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_SansSerif-Italic.ttf",
+      "size": 22364,
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_SansSerif-Italic.woff",
+      "size": 14112,
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_SansSerif-Italic.woff2",
+      "size": 12028,
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_SansSerif-Regular.ttf",
+      "size": 19436,
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_SansSerif-Regular.woff",
+      "size": 12316,
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_SansSerif-Regular.woff2",
+      "size": 10344,
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Script-Regular.ttf",
+      "size": 16648,
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Script-Regular.woff",
+      "size": 10588,
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Script-Regular.woff2",
+      "size": 9644,
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size1-Regular.ttf",
+      "size": 12228,
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size1-Regular.woff",
+      "size": 6496,
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size1-Regular.woff2",
+      "size": 5468,
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size2-Regular.ttf",
+      "size": 11508,
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size2-Regular.woff",
+      "size": 6188,
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size2-Regular.woff2",
+      "size": 5208,
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size3-Regular.ttf",
+      "size": 7588,
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size3-Regular.woff",
+      "size": 4420,
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size3-Regular.woff2",
+      "size": 3624,
+      "sha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size4-Regular.ttf",
+      "size": 10364,
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size4-Regular.woff",
+      "size": 5980,
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Size4-Regular.woff2",
+      "size": 4928,
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Typewriter-Regular.ttf",
+      "size": 27556,
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Typewriter-Regular.woff",
+      "size": 16028,
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7"
+    },
+    {
+      "path": "public/katex/fonts/KaTeX_Typewriter-Regular.woff2",
+      "size": 13568,
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+    },
+    {
+      "path": "public/katex/katex.min.css",
+      "size": 24793,
+      "sha256": "00e0b094171b07f58422075f469b4feac2b2f7bce1aeec943c08da4d697f4dcf"
+    },
+    {
+      "path": "public/models/comer/decoder_int8.onnx",
+      "size": 4118047,
+      "sha256": "658901d81ca3aa4b62b0da262e8fe67ebcfdac19cfb52ca2cfd076bebd481088"
+    },
+    {
+      "path": "public/models/comer/encoder_int8.onnx",
+      "size": 3460779,
+      "sha256": "272f17c7b120db61db6cd8d77e695d0139144044abd57d9b23284435a5d916fa"
+    },
+    {
+      "path": "public/models/comer/vocab.json",
+      "size": 3697,
+      "sha256": "1d75cbbea3bed558683d7e9c3b3c72069ef2143a155d5f8c610f85a281af000c"
+    },
+    {
+      "path": "public/tess/tesseract-core-lstm.wasm",
+      "size": 2855361,
+      "sha256": "66b17df6e20c5329a17ffa9c202a47eaa3e32500b253d4c7f38e7f2bc01457c3"
+    },
+    {
+      "path": "public/tess/tesseract-core-lstm.wasm.js",
+      "size": 3896484,
+      "sha256": "eef5f8b2f8e20e150680b20adaec4a60babafee3adbe8a94583c81fee46e8680"
+    },
+    {
+      "path": "public/tess/tesseract-core-relaxedsimd-lstm.wasm",
+      "size": 2862266,
+      "sha256": "7985c92d4c64e7267d24cadffe1b2a1da6bf8aa55fdcaf953fe94fe122a24545"
+    },
+    {
+      "path": "public/tess/tesseract-core-relaxedsimd-lstm.wasm.js",
+      "size": 3905767,
+      "sha256": "861a536cf9ef8e63cb644d57bab39c388f37f7d6b6f60024b741c5f6b39a59b3"
+    },
+    {
+      "path": "public/tess/tesseract-core-relaxedsimd.wasm",
+      "size": 3456075,
+      "sha256": "45f8c9b516df326b6ae6b493ed3a6289df5cbd10490e7b6ff8bf5b12ea42d1da"
+    },
+    {
+      "path": "public/tess/tesseract-core-relaxedsimd.wasm.js",
+      "size": 4697227,
+      "sha256": "843074aa5bad1cc6421b74a86201768ced9f244795e4d81435435a61a40ce535"
+    },
+    {
+      "path": "public/tess/tesseract-core-simd-lstm.wasm",
+      "size": 2857601,
+      "sha256": "34e8d50cac216427d86bf397d610fdd9f49492539bbcdfbfccc4eda20c810bea"
+    },
+    {
+      "path": "public/tess/tesseract-core-simd-lstm.wasm.js",
+      "size": 3899472,
+      "sha256": "c58b46a4c796c0b8afccf77591d5b875b6896b45d402bbce8caa6f5362447b38"
+    },
+    {
+      "path": "public/tess/tesseract-core-simd.wasm",
+      "size": 3451410,
+      "sha256": "7d237a13edfeb0fa2f104744fccde0a00e0c076c3e23b7a8fc7af75ec9af2c3e"
+    },
+    {
+      "path": "public/tess/tesseract-core-simd.wasm.js",
+      "size": 4690932,
+      "sha256": "6b61ef4e911b5cf57e656bbfe983d6e2b3711a02dd164154ddda064566e8e09d"
+    },
+    {
+      "path": "public/tess/tesseract-core.wasm",
+      "size": 3449168,
+      "sha256": "c7f5ace62ac0ad065e71e9c6725f1d7cdf82e7eda8fba532cbb9563964da7098"
+    },
+    {
+      "path": "public/tess/tesseract-core.wasm.js",
+      "size": 4687944,
+      "sha256": "0bc6ce3e5fbbd0cd89706cf2fd70960e3372f4f01ee24265b26990808aaeb286"
+    },
+    {
+      "path": "public/tess/worker.min.js",
+      "size": 111307,
+      "sha256": "576b7df7e3393e137e51849357c9adb53fe7ac1bb69bfa06cf3d61520f182c6d"
+    },
+    {
+      "path": "public/tessdata/eng.traineddata.gz",
+      "size": 10923060,
+      "sha256": "ed350f3752f81ee8f38769edc14d92d997dababe23b565c59879372cc46a2468"
+    },
+    {
+      "path": "public/tipologie-supportate-e-limiti.pdf",
+      "size": 33155,
+      "sha256": "f9c656b492bd3647e8d2f584fcf26692e63bc0dd0fdbb9604aa9a96897991175"
+    },
+    {
+      "path": "public/wasm/ort-wasm-simd-threaded.asyncify.mjs",
+      "size": 47507,
+      "sha256": "7236653b8565da4046e459cd0e274123419a1d9f1f8f18fd36c28058346ca655"
+    },
+    {
+      "path": "public/wasm/ort-wasm-simd-threaded.asyncify.wasm",
+      "size": 24254953,
+      "sha256": "7e83cd6cee77e478bc96a7e91b198144fb5e4126287daf1f9b54bb195ebcd55a"
+    },
+    {
+      "path": "public/wasm/ort-wasm-simd-threaded.mjs",
+      "size": 24180,
+      "sha256": "0a1e718d99c41b22c21f2520ff4f9e883a6b5533856e398d21816ee8eb8185d3"
+    },
+    {
+      "path": "public/wasm/ort-wasm-simd-threaded.wasm",
+      "size": 13479978,
+      "sha256": "d1ab1b94b16a65b29d710d0b587b29e7bed336827577623913479b8afe8113e6"
+    },
+    {
+      "path": "render.yaml",
+      "size": 683,
+      "sha256": "2b125520188caf9d9274ac0ad7db3b5935a546e4baad61fae40d5ec3b23ab7c7"
+    },
+    {
+      "path": "scripts/ascolto-motore-finto.cjs",
+      "size": 4132,
+      "sha256": "270a10a4aaf54dcd7b328622e2f07ce9ba53520d827137d4482ca43cff10305e"
+    },
+    {
+      "path": "scripts/audit-notazioni-guida.ts",
+      "size": 2007,
+      "sha256": "aa89e5255a1c2b79e3f152dcfb9f224a0a0cec2ac704594cd35b0202bc359a08"
+    },
+    {
+      "path": "scripts/audit-tipografia-ui.cjs",
+      "size": 7873,
+      "sha256": "c57f1caa4e7ad39de1865d664e7be20d367281ca8fc2356e4418a464d6597c08"
+    },
+    {
+      "path": "scripts/audit-vecchi-rifiuti.ts",
+      "size": 833,
+      "sha256": "a71b2253735b3f00ca9ea0e138cbee7b91e4ecd3e2a056e2571703d944b518d1"
+    },
+    {
+      "path": "scripts/cattura-pdf-test.cjs",
+      "size": 5596,
+      "sha256": "fde644c9a74c3a06e182e9df4c4b19598441af1a6ec3209ca9a9b2214a23cbb2"
+    },
+    {
+      "path": "scripts/check-pdf-margins.cjs",
+      "size": 1694,
+      "sha256": "afb9949bc48c755eaeeccdf6c30f5f3e72b9f5fb3748bdda4fdc2e73451a91cc"
+    },
+    {
+      "path": "scripts/check-source.mjs",
+      "size": 4487,
+      "sha256": "35728d456f95cb92d9232ebc120c8295809e526fab0260733d3375ac8151e460"
+    },
+    {
+      "path": "scripts/clona-app.py",
+      "size": 10964,
+      "sha256": "b887e7730a61ca43fbd5e7c0b8d81c25407f241cd6e635369d474614df32679e"
+    },
+    {
+      "path": "scripts/controlla-lunghezza-percorsi.ts",
+      "size": 448,
+      "sha256": "c1bcd7c1a713df5d22cb04a4e1f880cec3a77616ee0240267a5f6efd4ff355a5"
+    },
+    {
+      "path": "scripts/cornice-prova.cjs",
+      "size": 2926,
+      "sha256": "b660a743d020c6ab39756aef7c7233cbc12f6b534e891be1c97a8796fa1200db"
+    },
+    {
+      "path": "scripts/esito-box.cjs",
+      "size": 1432,
+      "sha256": "805860c2e61a35d1b9ba4f1f1365ee5846e64845bbcb8bc1b4ae25a4ae766b22"
+    },
+    {
+      "path": "scripts/export-verified.py",
+      "size": 9638,
+      "sha256": "b19e22f99f3e18b0ff274f15818d8125986412a7b88de2ebfb7c367b0e4b2aa1"
+    },
+    {
+      "path": "scripts/fixtures/foto-equazione.jpg",
+      "size": 6979,
+      "sha256": "f3edd9f33db915e19bd3a97f5aadd520fe1dd5971904555d1ce7a93f83914b2d"
+    },
+    {
+      "path": "scripts/fixtures/tratti-sintetici-riconoscimento.json",
+      "size": 6427,
+      "sha256": "d87e206c26676aa1e523e98f5ee59f699374c6b95048ef5ec470ef2d6f573f6d"
+    },
+    {
+      "path": "scripts/genera-ampliamento-indipendente.ts",
+      "size": 2726,
+      "sha256": "88282a9fb3fdb1354f8c11dbf64c48bb56ac424bb97512eed942480f3a64ad67"
+    },
+    {
+      "path": "scripts/genera-ampliamento-simbolico.ts",
+      "size": 2581,
+      "sha256": "2bb44ee9a5018065b380192f5bb43db3b6d20b928680b41cc928d11bef5487cb"
+    },
+    {
+      "path": "scripts/genera-casi-assoluti.ts",
+      "size": 592,
+      "sha256": "0c468bbfe1b80c0d792629315aca42fb4acd3b81b510becb03510738f2f82334"
+    },
+    {
+      "path": "scripts/genera-casi-composti.ts",
+      "size": 721,
+      "sha256": "bb6851409111bcf0fd10081d7dc3a1eb0a769baa34bb7537f2da1d6a60146887"
+    },
+    {
+      "path": "scripts/genera-cornice-font-inline.py",
+      "size": 4308,
+      "sha256": "dfbd30558f107a65249f4a616c74938d783392acae8f5fdb8ea6f34c7b834a59"
+    },
+    {
+      "path": "scripts/genera-forma-normale-indipendente.ts",
+      "size": 1603,
+      "sha256": "3987920b1fcfb8f78dc183ffbb1fc6e43caca55bbd2e638fe7b2db2f78550252"
+    },
+    {
+      "path": "scripts/genera-guida-notazioni-pdf.sh",
+      "size": 452,
+      "sha256": "4ec872d401676acd44eaf9c1422fde2e11a7d291f37d3fc535fce390b5e285ae"
+    },
+    {
+      "path": "scripts/genera-prodotti-parametrici.ts",
+      "size": 1531,
+      "sha256": "165168b75115c141205241019693d521b177abe67a06884f2004c67224da1209"
+    },
+    {
+      "path": "scripts/genera-risultati-fratte.ts",
+      "size": 734,
+      "sha256": "3f4a2fcb55c1818f8a7b30e004418b5c1e85832c415017b0657a8b720a93114a"
+    },
+    {
+      "path": "scripts/genera-risultati-sturm.ts",
+      "size": 710,
+      "sha256": "9153dcedf9194aaaee73674195a166482a86c6a6e3f5dee6bd452ab6c3554f46"
+    },
+    {
+      "path": "scripts/genera-segni-algebrici.ts",
+      "size": 901,
+      "sha256": "81acc3594cd9adcc2a2d193a58645ca7f888c3bdf7af4a29cd857ae3ed17f61d"
+    },
+    {
+      "path": "scripts/genera-sistemi-gaussiani-generali.ts",
+      "size": 1181,
+      "sha256": "aa01fd62e13d5282e6dc370770f1307b36537602d2db70a54e7c1bed9ec505e9"
+    },
+    {
+      "path": "scripts/genera-sistemi-gaussiani.ts",
+      "size": 1211,
+      "sha256": "491cdcb8aa4b742e533e5365dea2cdd70647da65b2287a7a36b8e49e21539559"
+    },
+    {
+      "path": "scripts/genera-sistemi-indipendente.ts",
+      "size": 1553,
+      "sha256": "8dbab926cc49afe0948d0a3bd8d57481d4faadca8e0218a92d70e9cfab4d33cd"
+    },
+    {
+      "path": "scripts/genera-sistemi-triangolari.ts",
+      "size": 1023,
+      "sha256": "78089980f86f32a34c0edce5b93752dada75a90f140f3df37bf71c5b30e4ff0c"
+    },
+    {
+      "path": "scripts/genera-tipologie-pdf.sh",
+      "size": 447,
+      "sha256": "d0cae413b7416ed78756af60017e5d98a6424ea24a054919909e5c3f319eacc1"
+    },
+    {
+      "path": "scripts/mock-ia.cjs",
+      "size": 1099,
+      "sha256": "b71f9fa37ba9754db7cbde7ba08da73930430614d36e508853564a70fe9fea9a"
+    },
+    {
+      "path": "scripts/prova-nuove-parametriche-sistemi.ts",
+      "size": 1613,
+      "sha256": "3cdd9888dea04893dc777c2142c46a9417d68d263279c52027cd42ff442b7ec5"
+    },
+    {
+      "path": "scripts/prova-pdf-sistemi.ts",
+      "size": 1969,
+      "sha256": "58b42ae9a63835371c525b9ed15bec6dd5f6c37103fecbb6b1a4383bbfe2ca33"
+    },
+    {
+      "path": "scripts/qa-cornice.mjs",
+      "size": 13459,
+      "sha256": "998df6338c222dbc6d399f4a49b564e90977031ad694fd4b197dea49e776e1f3"
+    },
+    {
+      "path": "scripts/test-accessibilita-massima.cjs",
+      "size": 4869,
+      "sha256": "49dcedb4582a295f5021a018dbcdf861951bbce868ea67bbf7ba6ca95893bb16"
+    },
+    {
+      "path": "scripts/test-accessibilita.cjs",
+      "size": 7478,
+      "sha256": "e6eff03c8ffaf0361ebfce93899d29e0bc98402b2d71fa8330269074474a866a"
+    },
+    {
+      "path": "scripts/test-ampliamento-ia-reale.cjs",
+      "size": 3086,
+      "sha256": "c3667f82e8f4dc7570a5948fe3600fc76827e6de778c6f72f407651a33de35d5"
+    },
+    {
+      "path": "scripts/test-ampliamento-simbolico-sympy.py",
+      "size": 7643,
+      "sha256": "503f2963c4f74cdacb1a6bbbc389f5289f1e9cb4f0df33fe041123ee6f426d82"
+    },
+    {
+      "path": "scripts/test-ampliamento-sympy.py",
+      "size": 3828,
+      "sha256": "5be8614e282046fec2a7763a93e3505e1baf844293221777c32a11fcc1699511"
+    },
+    {
+      "path": "scripts/test-ampliamento-ui.cjs",
+      "size": 7916,
+      "sha256": "6be0a1d08daf95c3c81b43c274c38e02f03849ef36fa51bcd1dc5b94850d16e0"
+    },
+    {
+      "path": "scripts/test-ascolto-lettura.ts",
+      "size": 11568,
+      "sha256": "03f289129773cb0016fbccb0946b8bdc4f9e3ac1542b88b99a0dde7311c9a440"
+    },
+    {
+      "path": "scripts/test-ascolto-ui.cjs",
+      "size": 32569,
+      "sha256": "f9ca464154688af4f35cc7dc89f09cf56f0f789ed432ae62c33c98386efd89f6"
+    },
+    {
+      "path": "scripts/test-assoluti-a-casi.ts",
+      "size": 1653,
+      "sha256": "be666e1f1b7615d26406bcc9985ff69a838ece046abb3c09c94ef45b0ee9fc17"
+    },
+    {
+      "path": "scripts/test-assoluti-indipendente.py",
+      "size": 1796,
+      "sha256": "de159c0a843c05623beb7f95747463084e605b07b448583534bf191b00b08e84"
+    },
+    {
+      "path": "scripts/test-bes-delta-e-verifiche.ts",
+      "size": 4428,
+      "sha256": "34d2b76d40e5f5c3ff61046cc498b861847051c9c651b1269648ffaf7f42c335"
+    },
+    {
+      "path": "scripts/test-bes-prodotti-divisioni.ts",
+      "size": 6315,
+      "sha256": "f3c78b0abf19df301adafd57f4def7266b0f347ad0cdb5d520763561eff8effe"
+    },
+    {
+      "path": "scripts/test-bes-sympy.py",
+      "size": 3216,
+      "sha256": "09a9d4817d9ef46c249f9074ee36ebebb5c210f008077d20ce5b39c3ee4c67ce"
+    },
+    {
+      "path": "scripts/test-bes-ui.cjs",
+      "size": 10142,
+      "sha256": "ff52627759ad4f785eef98b2d8e5df7683ab15c9c7ef159159fbb93464bf32d6"
+    },
+    {
+      "path": "scripts/test-binomio-complesso.ts",
+      "size": 1854,
+      "sha256": "ee6dc4565b04986edb32295acd3df7480afaa958d4796b820447c6c42bf58071"
+    },
+    {
+      "path": "scripts/test-calcoli-accessibilita-ui.cjs",
+      "size": 4469,
+      "sha256": "8af6e8c0159228cd355c4868ac411fd2e668fb10f9a4ed5d0b749b82231aa50c"
+    },
+    {
+      "path": "scripts/test-calcoli-ia-reale.cjs",
+      "size": 2850,
+      "sha256": "6f93e19b884f3757d7b25eddec03bdf1590501f9f6df042512f90079c6f6422c"
+    },
+    {
+      "path": "scripts/test-calcoli-numerici-sympy.py",
+      "size": 2033,
+      "sha256": "b479f496b8a8ae01c0b9c5ab25f011586bbc8bc5626a5c1e0f8428c44906e8a6"
+    },
+    {
+      "path": "scripts/test-calcoli-numerici-ui.cjs",
+      "size": 10438,
+      "sha256": "b25bdd73ff66a0fbda757cf74107c629c460bbd646fe203f67b2911d381d4808"
+    },
+    {
+      "path": "scripts/test-calcoli-numerici.ts",
+      "size": 8580,
+      "sha256": "05d563c81d9e05a8869be024bc7754d23e8bc1209b23f29b34902b7613ca87bd"
+    },
+    {
+      "path": "scripts/test-clone.cjs",
+      "size": 11253,
+      "sha256": "bc6dd03582dba308a4708f67cbb25d58c5e2c0b33722dd45aff33a258a12eded"
+    },
+    {
+      "path": "scripts/test-coefficiente-secondo-grado-ui.cjs",
+      "size": 13885,
+      "sha256": "866c7a74ef61d8180b1e7aaa2b81daeb0e34d1f568e712d7b7f8f1be94ebb7e8"
+    },
+    {
+      "path": "scripts/test-coefficiente-secondo-grado.ts",
+      "size": 8286,
+      "sha256": "6868224b1b3bca1da0b4a2c25d0d487a0225c915eaf632799630965e833d5939"
+    },
+    {
+      "path": "scripts/test-complessi-grado-superiore.ts",
+      "size": 6607,
+      "sha256": "bc7b003511bdc1e313740e3d1fa87d392dc5a753bdd3f04860d8eb7ff8a1cfdf"
+    },
+    {
+      "path": "scripts/test-complessi.ts",
+      "size": 2745,
+      "sha256": "e919624e7e6153b1eca63e8fec09730938378e77de8d87906ad89aad48772f17"
+    },
+    {
+      "path": "scripts/test-completa-esercizio-ui.cjs",
+      "size": 13083,
+      "sha256": "982632cd95f03021e3972958a5a64c23eb6e7ca0c24689000dc08d25888e91ea"
+    },
+    {
+      "path": "scripts/test-completa-esercizio.ts",
+      "size": 6182,
+      "sha256": "f6a7716c8b0878074447a5526a3053fc07f519f66d505272aacd53dcd466546c"
+    },
+    {
+      "path": "scripts/test-composizioni-annidate.ts",
+      "size": 1834,
+      "sha256": "e4453812b2a6023e5c2bd458a4abbfbf56468830dd634af6cf6b73b289be6940"
+    },
+    {
+      "path": "scripts/test-composte-sympy.py",
+      "size": 2191,
+      "sha256": "ab98dda15607ee1bb03167262df8c9ff802b317d498ff243905e327831b8d984"
+    },
+    {
+      "path": "scripts/test-condizioni-algebriche.ts",
+      "size": 1190,
+      "sha256": "fd1aa82c199f8c007ad3bad912e977aee950ad4dfaf361776f450d61665d6412"
+    },
+    {
+      "path": "scripts/test-copertura-avanzata.ts",
+      "size": 2306,
+      "sha256": "47dfcdcda0eda4049a53a44811b7a003e14808ff3c3475e63bcf61430542dfb2"
+    },
+    {
+      "path": "scripts/test-cornice-clone.cjs",
+      "size": 7817,
+      "sha256": "660f03296481a55cb8542917c9f3d5baf26d7571bee5d59dc2c01fc6349d07d1"
+    },
+    {
+      "path": "scripts/test-cornice-prod-aggiornata.cjs",
+      "size": 2549,
+      "sha256": "5977f693624ba3d07175a0f76a41542c35bc637f721616d6670aa9ebab72671b"
+    },
+    {
+      "path": "scripts/test-cornice-produzione-live.cjs",
+      "size": 6394,
+      "sha256": "a4866cf982ccdc2846f355f9f642fb212e7fac1cdedbffd11ee485430cddb0a6"
+    },
+    {
+      "path": "scripts/test-correzioni-bes-terza-liceo-ui.cjs",
+      "size": 12670,
+      "sha256": "50198bdc90f6288850e253364315482852657d4431d563b23477d37d5dd84495"
+    },
+    {
+      "path": "scripts/test-distanza-pulsanti-ui.cjs",
+      "size": 9460,
+      "sha256": "7ffcde7b89f0b57cee1dda3b04bc66a08c448b9096c59c6c1225ba4750edb45b"
+    },
+    {
+      "path": "scripts/test-divisione-monomi-box.ts",
+      "size": 7161,
+      "sha256": "68d80e3a2615faabcb17a378bf8dbff24e1b666886270c4c0e76214a39681de0"
+    },
+    {
+      "path": "scripts/test-dominio-accessibile.cjs",
+      "size": 4621,
+      "sha256": "c15b0dd4a8fb07adfa6f26f52630cc932fc97b5242e69bdd6543369efc70d5a1"
+    },
+    {
+      "path": "scripts/test-equazione-foto-radicale-ui.cjs",
+      "size": 11887,
+      "sha256": "c08b59dd14bf26e43a9d945174c937c2ab11fc98dd29c874e9eeb3b34aebffa1"
+    },
+    {
+      "path": "scripts/test-equazione-potenza-ui.cjs",
+      "size": 12766,
+      "sha256": "90df6a4e1e10f435e0d7c013403b50348b7388ea80a70aa278671c7e8b970867"
+    },
+    {
+      "path": "scripts/test-equazioni-ampliate.ts",
+      "size": 2536,
+      "sha256": "bc19e77dafb424dfdc283f633f6113fd4fed0093f16a336cc1761f3e610464ff"
+    },
+    {
+      "path": "scripts/test-equazioni-potenza-sostituzione.ts",
+      "size": 11362,
+      "sha256": "c6d9dc665baf6f221917fc72b86ae5e70500fba011432df6d301cf57f47355cb"
+    },
+    {
+      "path": "scripts/test-equazioni-potenza-sympy.py",
+      "size": 6155,
+      "sha256": "006903436266ad5536da0410341140cf47e0b831d0f5246cb772bdda52153732"
+    },
+    {
+      "path": "scripts/test-equazioni-radicali-sostituzione.ts",
+      "size": 9600,
+      "sha256": "b56aa81f194b9c171b6e0d66b8b52fbd54ae9c264c9e214bda1dcc3aad1be40c"
+    },
+    {
+      "path": "scripts/test-equazioni-radicali-sympy.py",
+      "size": 2736,
+      "sha256": "a6331997865e6eb7bee1e875fadafc36ac61f02bb43c3d01d376697860127b49"
+    },
+    {
+      "path": "scripts/test-errori-inserimento.cjs",
+      "size": 2993,
+      "sha256": "d919df1aa1ebd5e812012cb53d9ca686abe56d1c3262b6873a2dd0a00f1c19a7"
+    },
+    {
+      "path": "scripts/test-esito-finale-ui.cjs",
+      "size": 14586,
+      "sha256": "4a9ab4deaa451430802bae63ea11580fef76e738bf5acadef8eb1ce7ece94b0c"
+    },
+    {
+      "path": "scripts/test-famiglie-ui.cjs",
+      "size": 11249,
+      "sha256": "1b23e2c39775ef65ffd0b80f9c8acbefe2a7e6e442d2fcb06a5b8a3e4f817509"
+    },
+    {
+      "path": "scripts/test-forma-normale-ia-reale.cjs",
+      "size": 2962,
+      "sha256": "50f0b2cc39b963e94d448c4b2f7846561574ac90d42489ce06f12fe529ec26c4"
+    },
+    {
+      "path": "scripts/test-forma-normale-sympy.py",
+      "size": 2559,
+      "sha256": "824ca7932688da50bb48478c8f60aa22d61060b45c7e8a6fcce2f4971a23fc07"
+    },
+    {
+      "path": "scripts/test-forma-normale-ui.cjs",
+      "size": 7702,
+      "sha256": "4796ffd3ed0d70dcadae0ff83129556a2dc537a567964e5a08979db4b706814c"
+    },
+    {
+      "path": "scripts/test-forma-normale.ts",
+      "size": 7273,
+      "sha256": "e58ae3ea09c44fac9ff6d88cfc9be7794bcce6f6052afd2dc36cf6e14a476d04"
+    },
+    {
+      "path": "scripts/test-forme-ridotte-e-pdf.ts",
+      "size": 13289,
+      "sha256": "41ca5e62eaf3e935b81a1ecfc951c5bede15bd215c922a8cea8673bf32cd45a7"
+    },
+    {
+      "path": "scripts/test-forme-ridotte-sympy.py",
+      "size": 3986,
+      "sha256": "dc4cf2c727fdb2e4cf2f9a0c168c6421bc1334cd6fe530283d61a0670b44b1f1"
+    },
+    {
+      "path": "scripts/test-forme-ridotte-ui.cjs",
+      "size": 14200,
+      "sha256": "0f9d91d6a2a8945c06d5427fbbc7121631b43e6c51bd6f780e660201411735a0"
+    },
+    {
+      "path": "scripts/test-foto-quadratico-calcoli-ia-reale.cjs",
+      "size": 4602,
+      "sha256": "06667c826f357dd40a749eaf6a7c97af9a6fda4743af5c1efa74743acc0855cb"
+    },
+    {
+      "path": "scripts/test-foto-sistemi.ts",
+      "size": 1499,
+      "sha256": "a1c016ee89a4fc6ff77ac3bd1d97fc6d1ac46cc51389aa81073628e474792611"
+    },
+    {
+      "path": "scripts/test-fratte-isolamento.ts",
+      "size": 1433,
+      "sha256": "11c47545f5a20a0c27b9e8d53149da546d3d33939c9fee9bd72ba00509431ff7"
+    },
+    {
+      "path": "scripts/test-fratte-sympy.py",
+      "size": 1768,
+      "sha256": "cea4a306b94f7987ed6e1152f520b79ba0b5d25bb2f038873b89b97c46127afb"
+    },
+    {
+      "path": "scripts/test-frazioni-annidate-equazioni.ts",
+      "size": 9877,
+      "sha256": "63fcc5760155ea5c6fe891ea3e98f8b66a5f18266a5b32ff76d37f9d9c5642a9"
+    },
+    {
+      "path": "scripts/test-free-branch.ts",
+      "size": 5736,
+      "sha256": "db1640d15ab15e22fc1b9f7285156d81cd421dbda8f2cc98373a2597d3224a1e"
+    },
+    {
+      "path": "scripts/test-funzioni-parametriche.ts",
+      "size": 2242,
+      "sha256": "318dea81b657badd691d7dbdd2c1e6a5d12d61dbe42ad88564c6121388238d34"
+    },
+    {
+      "path": "scripts/test-guida-digitazione-ui.cjs",
+      "size": 3690,
+      "sha256": "c2d18933c5d99c43f525899e285db947d141d597b83ea58977f66dbb2a5f9c97"
+    },
+    {
+      "path": "scripts/test-guida-digitazione.ts",
+      "size": 3777,
+      "sha256": "a519a169ab9c257e7b204cbf3a780103b37f162378bdcefc106f91371c4be28b"
+    },
+    {
+      "path": "scripts/test-ia-guest.cjs",
+      "size": 2659,
+      "sha256": "8ef637132098299e03a8cea1e68b1dc851fc1b72d445e50cc78afea9b0dd753d"
+    },
+    {
+      "path": "scripts/test-ia-lotti.cjs",
+      "size": 3490,
+      "sha256": "1e04ba78ecf7fc8de5a887a292ef5851656ec36eab99ecf57cbe5178abcaf30e"
+    },
+    {
+      "path": "scripts/test-ia-ui-live.cjs",
+      "size": 2560,
+      "sha256": "c6ab86016d7a6b26848d9fa04008c33e24fb7babf7d2cb375886535d2570b4f6"
+    },
+    {
+      "path": "scripts/test-idratazione-lenta.cjs",
+      "size": 3433,
+      "sha256": "bdbe9848fb9d78c65e3b50295c8e7b1f75579392c6f5ac8aec0520ed10163be1"
+    },
+    {
+      "path": "scripts/test-invio-email-ui.cjs",
+      "size": 6657,
+      "sha256": "bad4a7b0ae408e14f8d12f9eca806efec0b8004842537eceac7f55d667bbe51a"
+    },
+    {
+      "path": "scripts/test-isolamento-composto.ts",
+      "size": 1752,
+      "sha256": "240d11c1d05900f433a99af5aa4f9a30bc4cfc37d0314d533c4f0acbea774a31"
+    },
+    {
+      "path": "scripts/test-isolo-x-segno-ui.cjs",
+      "size": 10702,
+      "sha256": "869b08af698c95cc747fe8ab4ed4d2f4e5416b54359d8a7e259c5f758f473fb4"
+    },
+    {
+      "path": "scripts/test-isolo-x-segno.ts",
+      "size": 10853,
+      "sha256": "23e69e9abd1d72a0c2d766e73657b9e7d9ce4ec5a75e5f50db0d669642f762f9"
+    },
+    {
+      "path": "scripts/test-isolo-x-unitario.ts",
+      "size": 8849,
+      "sha256": "51d0220bab046e6576c63305873ca9d5e789afd9201af6fd54a7bd83a9bd8f2c"
+    },
+    {
+      "path": "scripts/test-lavagna-fallback-seconda.cjs",
+      "size": 3178,
+      "sha256": "5fa9ca32337fa18b3ad390ef13ee311c17681504f8228678b8226e9d2cd287d5"
+    },
+    {
+      "path": "scripts/test-lavagna-foto.cjs",
+      "size": 6977,
+      "sha256": "4b22649acbf389ce70ac8795ffba026ee0d34fb7774a17b5a4e33242b47f7f03"
+    },
+    {
+      "path": "scripts/test-lavagna-route-reale.cjs",
+      "size": 4390,
+      "sha256": "3b6263124834af8a422c7125ceddadd572ee75674ebb5d670ac28b1878ba03b2"
+    },
+    {
+      "path": "scripts/test-lavagna-seconda-pagina.cjs",
+      "size": 8980,
+      "sha256": "3cbd8c0c787abcc6db0578aa3a52ba3719f3069499c770af2ecdff2f29116798"
+    },
+    {
+      "path": "scripts/test-layout-larghezze-ui.cjs",
+      "size": 10593,
+      "sha256": "3aff6be735e20be3ac0cce6fcb00c66bf5671f5dc06033e6cd725d60856dc15c"
+    },
+    {
+      "path": "scripts/test-limite-15-box.ts",
+      "size": 2452,
+      "sha256": "a689bc7acac5b6b07926a2cf2faf860d0c2df972fb91ab9a22e4e057e933ba6f"
+    },
+    {
+      "path": "scripts/test-menu-fallback-ui.cjs",
+      "size": 6293,
+      "sha256": "80ba1746f69ee56216c2a32736096ec6f419024b7ef84fa9730d6a5d0319b215"
+    },
+    {
+      "path": "scripts/test-microfono-simulato.cjs",
+      "size": 4102,
+      "sha256": "701d5d21a55725387393316256dbe946b8d1a36c88620145c5cdd8bb54fd2c3d"
+    },
+    {
+      "path": "scripts/test-mobile-riferimento.cjs",
+      "size": 6586,
+      "sha256": "e4442f1e0991894437c8d052341707f4b713f224a7cab3e1cdc2e6926cd3c3d3"
+    },
+    {
+      "path": "scripts/test-modalita-libera-ui.cjs",
+      "size": 9319,
+      "sha256": "dea97fdc06ea58f40a29a6172b3164da759a750ee8623974a1a61e3bb53f3378"
+    },
+    {
+      "path": "scripts/test-monomi-route-reale.cjs",
+      "size": 3711,
+      "sha256": "b56cdecb42c9b2a0ccafb65db034233612dd104bfb7f777ba93dc8a89855bd0d"
+    },
+    {
+      "path": "scripts/test-monomi-sympy.py",
+      "size": 1492,
+      "sha256": "1e9514fcad9abdaf8b5da5dbcdcd8fc644c2ce3ba4d1111f8d79a81f662504d9"
+    },
+    {
+      "path": "scripts/test-monomi-ui.cjs",
+      "size": 10334,
+      "sha256": "0df79844e8665465c7f44c6aa0d8c69064b23b295940aa99d597a4d9bb7661e4"
+    },
+    {
+      "path": "scripts/test-monomi-unificati.ts",
+      "size": 6253,
+      "sha256": "f1043446a773eb54ec0fc1ddda7f179601b47d83fc9c5a4fb31e298d8a047d1c"
+    },
+    {
+      "path": "scripts/test-multi-fattori-addendi-sympy.py",
+      "size": 4357,
+      "sha256": "3c3870a3b37bf729688197d7581183050b4c756de0ea148578e99be3f8dd9863"
+    },
+    {
+      "path": "scripts/test-multi-fattori-addendi-ui.cjs",
+      "size": 14961,
+      "sha256": "7519e2f922d17a0e30bd026a459f19f8aa2001bc704521c5577fbffc506dc63a"
+    },
+    {
+      "path": "scripts/test-multi-fattori-addendi.ts",
+      "size": 11591,
+      "sha256": "7c2c0e616fa8d40d10e4f598fce003a0f14f87ea8b8db5bb85f25139d15c10f8"
+    },
+    {
+      "path": "scripts/test-nessun-box-senza-calcolo.ts",
+      "size": 9226,
+      "sha256": "b6706a997c80a8a2d329fe12741b1ea2609679e6d727107e6c7885e74726bc31"
+    },
+    {
+      "path": "scripts/test-notazione-e-pillole.ts",
+      "size": 2858,
+      "sha256": "916e2b22bd8572b26727d620fa78588719c86928dbd7705837f5e02f872b4060"
+    },
+    {
+      "path": "scripts/test-notazione-soluzioni-tastiera.ts",
+      "size": 1531,
+      "sha256": "d689bcf31f4b8c5f44a3aff6bb290cf0540b343f52700df19391b0e43d299aec"
+    },
+    {
+      "path": "scripts/test-notazioni-guida.ts",
+      "size": 3677,
+      "sha256": "8428a870d6f0667fdcc5f3321e804246eb8b9b7c75f7446c5c788b8e2fcb0438"
+    },
+    {
+      "path": "scripts/test-nuove-trascendenti.ts",
+      "size": 3952,
+      "sha256": "0a75002a7839e4e49e73beb78dc79acb740f19c945718f618dd4f149b052ac77"
+    },
+    {
+      "path": "scripts/test-nuovi-percorsi-ui.cjs",
+      "size": 8518,
+      "sha256": "b69fd00f993c1d61d7db7452dcec947f20d50c0ab89dbc5509f461b6943848c1"
+    },
+    {
+      "path": "scripts/test-nuovi-simbolici-ia-reale.cjs",
+      "size": 2961,
+      "sha256": "60832a105fb2600e7dfba87581c32ec2a2bd347064041c9c85f2cb74b1969008"
+    },
+    {
+      "path": "scripts/test-nuovi-simbolici-ui.cjs",
+      "size": 10844,
+      "sha256": "cb532ee2a205042f98d1c77d74c4f197b7f92b0b1b59373a4568fb820785dfa4"
+    },
+    {
+      "path": "scripts/test-nuovi-simbolici.ts",
+      "size": 4094,
+      "sha256": "3b6fa1ff161a11da10cc5123046907cf0586ec6bc5f7fdbdad410881c6a9d5ba"
+    },
+    {
+      "path": "scripts/test-ordine-risposte-ui.cjs",
+      "size": 4713,
+      "sha256": "643eb224ee5cbb8992c826de7ae34b64559639ce6e79f50cfcab79773ece5789"
+    },
+    {
+      "path": "scripts/test-ordine-risposte.ts",
+      "size": 1996,
+      "sha256": "90c2ff80185d3bda659ed7325d34a86cbac498215e62da77bd4313ea2a608e6d"
+    },
+    {
+      "path": "scripts/test-parametriche.ts",
+      "size": 1762,
+      "sha256": "39ae21ca93d633aa542c28097f15560ba219e57ce6dea25be08f9e128c4ccff6"
+    },
+    {
+      "path": "scripts/test-parentesi-sistemi.ts",
+      "size": 3019,
+      "sha256": "3afb42d99c2de707f612114edefeca93d8fe849fdbc8cb87601e4a0dac6364b4"
+    },
+    {
+      "path": "scripts/test-pdf-cornice.cjs",
+      "size": 3391,
+      "sha256": "019cd9f2ca5fb108a0a0068e9e3f7b658809a8fe7a0141aff6715c8b8f0650f4"
+    },
+    {
+      "path": "scripts/test-pdf-email.ts",
+      "size": 7017,
+      "sha256": "dff45657da6c8a10acf0ab5c7c5c585ddd599e9cb94d61097106b51c0442d9c6"
+    },
+    {
+      "path": "scripts/test-pdf-equazioni.ts",
+      "size": 4210,
+      "sha256": "05a0d6911ea6f0ddba5affc03ecf3fd98b2a568b2d54d67dadcc511039b7f52b"
+    },
+    {
+      "path": "scripts/test-pdf-famiglie.ts",
+      "size": 1993,
+      "sha256": "ca71abf7ef4854152ec189a1e17c020c86fa253a2d4d69c36e3d3227228a1003"
+    },
+    {
+      "path": "scripts/test-pdf-monomi-ui.cjs",
+      "size": 6404,
+      "sha256": "254203eaf38a8a0497eacaad25bd55eef5f15fe2642a2de137ca19883dda55b4"
+    },
+    {
+      "path": "scripts/test-pdf-nuove-famiglie.ts",
+      "size": 1788,
+      "sha256": "801dda85457e923ce130638b97ad412ac10e1071b21391c0075c0f0e8eabc494"
+    },
+    {
+      "path": "scripts/test-pdf-pillole.ts",
+      "size": 4441,
+      "sha256": "f0c468196a67882ff677fff15e24819924ecf6f4cd4aed171bf606711bccaee5"
+    },
+    {
+      "path": "scripts/test-pdf-radici-99.ts",
+      "size": 895,
+      "sha256": "f18d4e3e276f76692f1a594c9eb093129974de3a3586637d5c978c81ecd7bbac"
+    },
+    {
+      "path": "scripts/test-pdf-risorse-non-disponibili.cjs",
+      "size": 1819,
+      "sha256": "0f076abeff0eb0a44c536d46176498e1de2a81b2bea2f540e6c2f6e8da5e8daa"
+    },
+    {
+      "path": "scripts/test-pdf-senza-box.ts",
+      "size": 5764,
+      "sha256": "f037b27465d235d3ec622ddb4b7cbc8d66f5e66c153d9d3a235f83e87cd024a4"
+    },
+    {
+      "path": "scripts/test-pillola-rossa-box.ts",
+      "size": 6479,
+      "sha256": "686bd6781a7d30999b6c4cdf88087b941027a204fc994f6f82a54fbd9c7574e9"
+    },
+    {
+      "path": "scripts/test-pillola-rossa-ui.cjs",
+      "size": 10661,
+      "sha256": "5a1c5a778f60f28d0a8845036a9be40c2a6a9130386d665d4eaa2b0827ca609f"
+    },
+    {
+      "path": "scripts/test-pillola-sistemi-ui.cjs",
+      "size": 9126,
+      "sha256": "55facac6494fa1f544f0c4bb220b12f1079f5d5fa754ce754d6df40bb364f7e4"
+    },
+    {
+      "path": "scripts/test-pillola-sistemi.ts",
+      "size": 15774,
+      "sha256": "ec87c4c536c1495433473c7a0fd1c219d9ceef096f43bd258a4cee2f1bd0cc1e"
+    },
+    {
+      "path": "scripts/test-pillole-equazioni.ts",
+      "size": 8049,
+      "sha256": "3e9eb4881b735e97c9ef296ed3cf5d28191971bcc2167a3c004de97b42fd2dc4"
+    },
+    {
+      "path": "scripts/test-pillole-sympy.py",
+      "size": 3842,
+      "sha256": "d813bf621f2d310bb3461ccffd0002825ec58cd04d9acb6444ef174b54c51c46"
+    },
+    {
+      "path": "scripts/test-pillole-ui.cjs",
+      "size": 12344,
+      "sha256": "15a836293976766d911405aa4c58c70250ffe117f43db41fe31467a393a028f3"
+    },
+    {
+      "path": "scripts/test-polinomio-route-reale.cjs",
+      "size": 4518,
+      "sha256": "bb54abdd026dd33937f03156286cfbc5e8324c9072038eaab3e59fa5f0da71fc"
+    },
+    {
+      "path": "scripts/test-prodotti-limite-box.ts",
+      "size": 8553,
+      "sha256": "7c79758366b0042dcbf14fae74f9a7bf65a15e24c0de41e62a14d065b65c2470"
+    },
+    {
+      "path": "scripts/test-prodotti-limite-sympy.py",
+      "size": 3279,
+      "sha256": "f87d9100b3a9b04a6d86ef0903d409a5356fa6663fb37a93335621950481099a"
+    },
+    {
+      "path": "scripts/test-prodotti-limite-ui.cjs",
+      "size": 8096,
+      "sha256": "e5ccc98de7d0f6705cdfecd0946beb1b83d9477be0cb96f0568401eb34ca7ddb"
+    },
+    {
+      "path": "scripts/test-prodotti-parametrici-sympy.py",
+      "size": 3409,
+      "sha256": "788b4ee96bedfbe1080ea8b66350f14c742a9ce944badfc5268ef1b07bc78f5e"
+    },
+    {
+      "path": "scripts/test-prodotti-parametrici.ts",
+      "size": 2570,
+      "sha256": "aeb5a4720ed062ab5b4445b15bf2653803b73c3ea20c44bb22f6f3c74b682d51"
+    },
+    {
+      "path": "scripts/test-prodotti-polinomi-sympy.py",
+      "size": 2763,
+      "sha256": "b818d4e75474dd2d0e72657d66f56f5b0c0201806ef0acd82a256e8a38528596"
+    },
+    {
+      "path": "scripts/test-prodotti-polinomi-ui.cjs",
+      "size": 12077,
+      "sha256": "05b07f2e1da1297a6ccfbfb8a8fcc09fdd5a0c64517b826f051a81120553a383"
+    },
+    {
+      "path": "scripts/test-prodotti-polinomi-un-box.ts",
+      "size": 5967,
+      "sha256": "ef378a78bf5579ca9e54f17282ae778b84e3fcaa694c197d52df7afcd1c125e7"
+    },
+    {
+      "path": "scripts/test-prodotti-sessione-ui.cjs",
+      "size": 3375,
+      "sha256": "2fdd17a2b81210c8d19bb8b3a6f08492e61424fb1bf2212881215eb158e8f628"
+    },
+    {
+      "path": "scripts/test-pulsanti-seconda-pagina-ui.cjs",
+      "size": 10995,
+      "sha256": "ee4886929a8d129a53e85c7a6d24c65cc0c68318434d9454873d9097324bbd1a"
+    },
+    {
+      "path": "scripts/test-quarto-anno-sympy.py",
+      "size": 9873,
+      "sha256": "36d116d397536b54300eb4c5beb96931d7368dd5dcaa1a2721454913ffcb7328"
+    },
+    {
+      "path": "scripts/test-quarto-anno-ui.cjs",
+      "size": 9219,
+      "sha256": "3a03fc319028437048d1f1fe3497b6b6c1337bd4ac951cc3670e49a7cb581333"
+    },
+    {
+      "path": "scripts/test-quarto-anno.ts",
+      "size": 10882,
+      "sha256": "d7259f2b9d0c9dd818a281f68b7e7a46150f515ee4afc0bbd322a14f4aac7ff9"
+    },
+    {
+      "path": "scripts/test-radici-99.ts",
+      "size": 2311,
+      "sha256": "f1aa998851525bbeb4d68fafb53175d0b9096c42a99878a77eb74e26690bcfed"
+    },
+    {
+      "path": "scripts/test-radici-affini-99.ts",
+      "size": 1823,
+      "sha256": "e4f22802221ce2e7c624d6eb8e52dcf6a560f31553ef3b64a7a739bc01cfb335"
+    },
+    {
+      "path": "scripts/test-radici-complesse.ts",
+      "size": 802,
+      "sha256": "b656351f59a907a00bc0b2fa2a3089e746aca0fb0f1b4a05d5a31d345cc090f4"
+    },
+    {
+      "path": "scripts/test-render-request.ts",
+      "size": 2084,
+      "sha256": "f077aa46e215be0b0084ffac514b07171b24d808c422192402fde0d5e68ed445"
+    },
+    {
+      "path": "scripts/test-revisione-leggibilita.cjs",
+      "size": 8221,
+      "sha256": "20bb9d828df852c0983c416340eb39d514a8d80caa31665e2fdf5de39b4cd88d"
+    },
+    {
+      "path": "scripts/test-riconoscimento-core.ts",
+      "size": 1795,
+      "sha256": "5b85899de9f2299043d7424597c5014e373dd1a6f29502473716dd265b2cf425"
+    },
+    {
+      "path": "scripts/test-riconoscimento-ia-reale.cjs",
+      "size": 3903,
+      "sha256": "e8a16c51d03ecb79ac5ed1123a9858e19490298680fb9ea0675f45f7d5b608ed"
+    },
+    {
+      "path": "scripts/test-riconoscimento-route-reale.cjs",
+      "size": 4101,
+      "sha256": "9623b04e960e80145fa9267be86da9f1fdd5b1bbddad953653aba013b4ba85e0"
+    },
+    {
+      "path": "scripts/test-riconoscimento-ui.cjs",
+      "size": 10744,
+      "sha256": "7ba54cfe0a2ebb1e8b10c9c0f3eee20b3db82f218c72438ace179ecdc10cf269"
+    },
+    {
+      "path": "scripts/test-ripresa-cambio-pagina-ui.cjs",
+      "size": 7734,
+      "sha256": "fbc08fdbf900985234ec96ee7798073493c911b5da3d491758028ab684575b96"
+    },
+    {
+      "path": "scripts/test-ruffini-schematico.ts",
+      "size": 8916,
+      "sha256": "fc000445b8a7c2d949941b6a11f1675034a0c3f28884e1bcd5a81e041b1d5c70"
+    },
+    {
+      "path": "scripts/test-ruffini-ui.cjs",
+      "size": 8022,
+      "sha256": "7483f87795dc2fdae5aef9f36a06e8678046db70a9b246359563db7e396d5e02"
+    },
+    {
+      "path": "scripts/test-scritte-spazi-pillole-ui.cjs",
+      "size": 10076,
+      "sha256": "1bb010e754d2833210f096f5ca50b62ead9c13d0649895038510dd29e53d54af"
+    },
+    {
+      "path": "scripts/test-segni-sympy.py",
+      "size": 2477,
+      "sha256": "65d6e37bc9cfb83d82f4bb7cf284cf1a765852d7b8050c2fbb7de15d3a06cd79"
+    },
+    {
+      "path": "scripts/test-senza-proprieta-ui.cjs",
+      "size": 8119,
+      "sha256": "d0428d530229485ff746be4568e13c1d61cf993f60d80c9d3c4ecd272bdde2bb"
+    },
+    {
+      "path": "scripts/test-sistemi-coefficienti-complessi.ts",
+      "size": 3931,
+      "sha256": "7974637528e3541d8f78f291d4796866e20cdb16579a55a0195e4ad155e0b99d"
+    },
+    {
+      "path": "scripts/test-sistemi-delegati.ts",
+      "size": 13720,
+      "sha256": "90f2722da1c70619d6f62d820a957593ed36c3e05932a6f3971c196fbf18d62b"
+    },
+    {
+      "path": "scripts/test-sistemi-gaussiani-generali-sympy.py",
+      "size": 1885,
+      "sha256": "fc800692e9d1ae26a2ed4ed18f040412aacac09f22f82377bace0d172aba9f6c"
+    },
+    {
+      "path": "scripts/test-sistemi-gaussiani-sympy.py",
+      "size": 2415,
+      "sha256": "0d1b4b8fce3f1993f7c453db22d9815f2e6ad749d2bb495201870c165b4ec063"
+    },
+    {
+      "path": "scripts/test-sistemi-ia-reale.cjs",
+      "size": 3457,
+      "sha256": "fd07a5890627e2c7fa8e7a290adb5f76b46148c2b38b7a2ca01327119c028be6"
+    },
+    {
+      "path": "scripts/test-sistemi-numerici-sympy.py",
+      "size": 763,
+      "sha256": "c827975ff7f1c27ef23926883adb49c47d6f9ee8a8e8b6a70b2bc03d4725da06"
+    },
+    {
+      "path": "scripts/test-sistemi-numerici.ts",
+      "size": 4018,
+      "sha256": "25c504c76f43525b94d981431dc80d566694f0acfc613e5109ed7c60fd6d6f56"
+    },
+    {
+      "path": "scripts/test-sistemi-quadratici-calcoli.ts",
+      "size": 1226,
+      "sha256": "5c35d9fffd092442dfd8769600b6661b771fa6b6bcdec9b0aba74c446289531c"
+    },
+    {
+      "path": "scripts/test-sistemi-radici-ui.cjs",
+      "size": 10884,
+      "sha256": "f67f25b4393af8c028a66847dd1c20b62fa36811e3850369b120e5853841287d"
+    },
+    {
+      "path": "scripts/test-sistemi-sympy.py",
+      "size": 5321,
+      "sha256": "4bb1c814e2fe5b20c014000b15c30e20bd14e5241447523bc943a6705653ea2d"
+    },
+    {
+      "path": "scripts/test-sistemi-triangolari-sympy.py",
+      "size": 1707,
+      "sha256": "ae6af6b0e442a49e1ffe89d844d88ff33ba53422b336f19e86ded61f4c7fc50f"
+    },
+    {
+      "path": "scripts/test-sistemi.ts",
+      "size": 5384,
+      "sha256": "5f2d1de71b32d1e16fecfaab65d22dc7685700b67b9d7df4d4a54d487c120ca9"
+    },
+    {
+      "path": "scripts/test-somme-frazioni-sympy.py",
+      "size": 3197,
+      "sha256": "cc28ab34a0ac3bd852d1aebc1389180085fd69bcb07a1d15349ab02c74564c07"
+    },
+    {
+      "path": "scripts/test-somme-frazioni-ui.cjs",
+      "size": 15332,
+      "sha256": "dea15225261b804e54fa638e73661bebe1c415fc22af46c8cd7c62e405727202"
+    },
+    {
+      "path": "scripts/test-somme-frazioni.ts",
+      "size": 9784,
+      "sha256": "8550847cc08d96d8f1dfde4bf10724fafcc5890e0e0cf9cb6659064f8b42ccc0"
+    },
+    {
+      "path": "scripts/test-sostituzione-sistemi.ts",
+      "size": 10760,
+      "sha256": "cb8d800f192a8fe25b2e87653bf56d258aa0effd8638a8ea9dd372a9039b63ae"
+    },
+    {
+      "path": "scripts/test-sostituzione-tre-incognite.ts",
+      "size": 7376,
+      "sha256": "b8000b014550c18ec9d311b67c3447194bc3d4fa47aec266cfbfb024df4abefc"
+    },
+    {
+      "path": "scripts/test-spazio-guida-pezzo.cjs",
+      "size": 4048,
+      "sha256": "f921b64c64bdf210a9ca6e5c3255adcdfc4acfa20b5aaa081f9d23dcf3e73086"
+    },
+    {
+      "path": "scripts/test-sturm-esatto.ts",
+      "size": 2229,
+      "sha256": "9f9711de9f34ef394465ade9420cc50c9a0cf28a6246329a70a0129ba3bc6d2a"
+    },
+    {
+      "path": "scripts/test-sturm-sympy.py",
+      "size": 1753,
+      "sha256": "6544d0b190e4df5eaabcf0fb930184d2929424b0c8a2c219e46fd98e0aeb1d4c"
+    },
+    {
+      "path": "scripts/test-tastiera-guida-ui.cjs",
+      "size": 3908,
+      "sha256": "9b42df88e7458fa324bb4721968f6558689926b3768ecf215b8528853ac9b3a7"
+    },
+    {
+      "path": "scripts/test-terza-pagina-aria-ui.cjs",
+      "size": 10681,
+      "sha256": "8fc213db4378497d8d30858a54abfdb19b20ca18a5bec618e8959a8ea72c7e3d"
+    },
+    {
+      "path": "scripts/test-tipologie-pdf.ts",
+      "size": 1224,
+      "sha256": "6bee1b391403488a47ebf5206c96e4ed95063fcd5243495c9f45db1235866ff5"
+    },
+    {
+      "path": "scripts/test-toolbar-mobile-16nov.cjs",
+      "size": 6717,
+      "sha256": "cf877a69d384e37f86b6fb767051c0c8dc7eaf1aa316aae12a39bb19c3a38b35"
+    },
+    {
+      "path": "scripts/test-tre-incognite.ts",
+      "size": 2215,
+      "sha256": "8b238ddaa25e8f653f592b01e10c961bb5d44e84e67f2ca10b390632fd356bff"
+    },
+    {
+      "path": "scripts/test-trig-combinata.ts",
+      "size": 2401,
+      "sha256": "91fd167c7d5fc14ec0e78fcb2bd54631c2786019332e5c661c76a836421fc976"
+    },
+    {
+      "path": "scripts/test-un-box-termine-noto-ui.cjs",
+      "size": 7606,
+      "sha256": "c0b3d9a2d40a67577d9fd8764b92f37a1afdad176b1ade0612d06aadb22e662e"
+    },
+    {
+      "path": "scripts/test-un-box-termine-noto.ts",
+      "size": 7942,
+      "sha256": "2b1800d097d9f33e5520103795ebf7e3d2ef09c033d8c9756ae8b53d051806d2"
+    },
+    {
+      "path": "scripts/test-unita-denominatori-sympy.py",
+      "size": 4435,
+      "sha256": "e4651ba4210496014fbc5efd6b86352c2d440d9ca04c67062cb0eb0603c5e43b"
+    },
+    {
+      "path": "scripts/test-unita-denominatori-ui.cjs",
+      "size": 9643,
+      "sha256": "2c2b7e01a4597138653b0255364df0e6d0dbd7f5cea8001b274a1461ddf0cd92"
+    },
+    {
+      "path": "scripts/test-unita-denominatori.ts",
+      "size": 7170,
+      "sha256": "b667b0e71da344e66a27904e487a38720f986903eba83b92056002eb5fc555e5"
+    },
+    {
+      "path": "scripts/test-vision-multicasi-reale.cjs",
+      "size": 2814,
+      "sha256": "2cdb30d01f1a7a29db6cb596a327f9fe2fd4823604fcfac32fdb0c466c67b395"
+    },
+    {
+      "path": "scripts/tests/test_archive_tools.py",
+      "size": 6667,
+      "sha256": "72b2847c0a224fb6b8986013d9abb2c71f04f73cff8a2538146d7a0850439d10"
+    },
+    {
+      "path": "scripts/tests/test_clone_app.py",
+      "size": 7613,
+      "sha256": "58078ad8e1b616f553cb42e2513a5b88bc05fedd2c8570e18798e5631ab1b9aa"
+    },
+    {
+      "path": "scripts/verify-archive.py",
+      "size": 4540,
+      "sha256": "5227b3b7964dae067ad64e337ca89af3cd831cd7f12468fce256bcb70fd82296"
+    },
+    {
+      "path": "server.render.ts",
+      "size": 499,
+      "sha256": "613e3ec5598a90156a7e8c26a35ea67a3f6151cd0f65939500887075f01168b2"
+    },
+    {
+      "path": "src/clone-widget.css",
+      "size": 57114,
+      "sha256": "060c6a195d09cd0c09e83a5390c9d4ff02b0d22bbbd9e88d97327ef42637099c"
+    },
+    {
+      "path": "src/components/AccessibilityToolbar.tsx",
+      "size": 9745,
+      "sha256": "2830c4f81e223685f24ae0da9e560e8a7dd8f5dbec03bc7ca27a1ba04c529c83"
+    },
+    {
+      "path": "src/components/CalculatorPanel.tsx",
+      "size": 11992,
+      "sha256": "3ae4b2555e41dda9282ec8c1a022877ee44f3d83dfa463b4e67168e1ba0c87d9"
+    },
+    {
+      "path": "src/components/ChoiceMenu.tsx",
+      "size": 2276,
+      "sha256": "2c3487545b12874a383382181871f64979f6c3d5760569699705d342b74c0a70"
+    },
+    {
+      "path": "src/components/ChoiceMenuFallback.tsx",
+      "size": 1723,
+      "sha256": "ae91962ba5fa34596fed5c9ddc1e159f283e3e6e6b6f60246a1c18f70ea69d39"
+    },
+    {
+      "path": "src/components/CropDialog.tsx",
+      "size": 25104,
+      "sha256": "fdbc36397b9d1bfbd21a0ca41cb8973129abee959acd02394636c841933e597b"
+    },
+    {
+      "path": "src/components/EquationCanvasAnswer.tsx",
+      "size": 22880,
+      "sha256": "c17d9ce7c25f88fc309312f213b8edb59b8e081b9636aa4960540a2b04343c81"
+    },
+    {
+      "path": "src/components/EquationClone.tsx",
+      "size": 53997,
+      "sha256": "292d7f9b2f0da3b706c5ac9a2e4d9f987a401e8cb97ad581327815a52de6ae8f"
+    },
+    {
+      "path": "src/components/EquationInput.tsx",
+      "size": 23704,
+      "sha256": "e223b71d2e4c3996799c57712be4fca4505ceb9b889f64cf3fac8dd317bd8987"
+    },
+    {
+      "path": "src/components/EquationMath.tsx",
+      "size": 583,
+      "sha256": "0e434148c378e8059d66cf9c430464a512956081fd53d659e864c51a19849114"
+    },
+    {
+      "path": "src/components/HandInput.tsx",
+      "size": 1941,
+      "sha256": "2bec003b8768e3c23f2364a0e3059e72fa09939086644eadb81319e16641b007"
+    },
+    {
+      "path": "src/components/MathDrawCanvas.tsx",
+      "size": 13155,
+      "sha256": "cc11f92f0d2c5721b83b263b6dc3fe3b2933a7b14ae85784108796af4f7d0504"
+    },
+    {
+      "path": "src/components/RuffiniDiagram.tsx",
+      "size": 2261,
+      "sha256": "acd41faeb2c8bc985b7d824f07bbb8368611d5776f5e95562c38cb9e36764e7a"
+    },
+    {
+      "path": "src/components/ui/accordion.tsx",
+      "size": 2048,
+      "sha256": "7b96cf50388ad3d07be64924ab33ba5f63b79a6a5749ebe4d31c789c0bc00d44"
+    },
+    {
+      "path": "src/components/ui/alert-dialog.tsx",
+      "size": 3866,
+      "sha256": "aeecd7967eb0be3bad2753b6633d9a43cc4c08cb35de872ffdc0b9f2b6a9b26c"
+    },
+    {
+      "path": "src/components/ui/alert.tsx",
+      "size": 1622,
+      "sha256": "eccfc7f6ca9d51407cb413a3ca4b5ac721898ac93d38e95c02c35188ad674abe"
+    },
+    {
+      "path": "src/components/ui/aspect-ratio.tsx",
+      "size": 269,
+      "sha256": "654f5d6e9ed17472305d7e6fc5de30453875ffae585f5d064aedc9e6945bdbb0"
+    },
+    {
+      "path": "src/components/ui/avatar.tsx",
+      "size": 1090,
+      "sha256": "c2382ff71d7ef3492096ed6ef35bf82e1fd421a81d55ca80453f5f5138eac360"
+    },
+    {
+      "path": "src/components/ui/badge.tsx",
+      "size": 1639,
+      "sha256": "51fd797c59e63d164ade736769f19f26e41c157daba29aa0b327b3b226f4d4ac"
+    },
+    {
+      "path": "src/components/ui/breadcrumb.tsx",
+      "size": 2371,
+      "sha256": "dd84657e30691ea7f14a785c13b660d6cd626c08ba1df8439c3eca858ee3cd7e"
+    },
+    {
+      "path": "src/components/ui/button-group.tsx",
+      "size": 2220,
+      "sha256": "ba1d824f0f4d8b5dd78a80fa766e3543eefb9173143652be2c7cb765af1864f5"
+    },
+    {
+      "path": "src/components/ui/button.tsx",
+      "size": 2087,
+      "sha256": "9b7892344505817e5002f1b6f9ae64ea021d86576c8311a01c06cfb3b9ded774"
+    },
+    {
+      "path": "src/components/ui/calendar.tsx",
+      "size": 7663,
+      "sha256": "89308bce82e8b23b611cfbc88bc19f7b341d7109ab9a2838c04cb50922113501"
+    },
+    {
+      "path": "src/components/ui/card.tsx",
+      "size": 1997,
+      "sha256": "1397e7d264d90162220ea7473b311e434651886267c71e7f58d4488be9d8ff39"
+    },
+    {
+      "path": "src/components/ui/carousel.tsx",
+      "size": 5603,
+      "sha256": "42f66e6fde568c209df5d58a4ca13c3ae92d120a04fd99f7be695d6a570ef0a9"
+    },
+    {
+      "path": "src/components/ui/chart.tsx",
+      "size": 10113,
+      "sha256": "47c4de202fe1dc229af94d2c86197251d279bee131d2a6fb75ab9e58cec71aab"
+    },
+    {
+      "path": "src/components/ui/checkbox.tsx",
+      "size": 1218,
+      "sha256": "4fc309590e66d3c41e3be5fb73f988b0e916e7bf5fff321c22c3a64cd4fe97cf"
+    },
+    {
+      "path": "src/components/ui/collapsible.tsx",
+      "size": 791,
+      "sha256": "95b5b9ea89a4105045c58b7eba539e57a1f4abc5a54d43ea0f7168f46b645eeb"
+    },
+    {
+      "path": "src/components/ui/command.tsx",
+      "size": 4838,
+      "sha256": "47910540789d4de9e890de63bfc0046f9cf6bfaa86d496a98c79622900f8520c"
+    },
+    {
+      "path": "src/components/ui/context-menu.tsx",
+      "size": 8284,
+      "sha256": "fe63c0a0dcabe749874ad19e07dee8418337c62dd64452fc08b5abf27b49b9eb"
+    },
+    {
+      "path": "src/components/ui/dialog.tsx",
+      "size": 6024,
+      "sha256": "1c8a979de6e22b7eb28d20392f6a52b9e08b4e8c18e52a0a69ed8be5d825f614"
+    },
+    {
+      "path": "src/components/ui/drawer.tsx",
+      "size": 4255,
+      "sha256": "573deecc31f90fcd96f53a37b2e5363eb326fe737cbdb28cac38a5d014734fc8"
+    },
+    {
+      "path": "src/components/ui/dropdown-menu.tsx",
+      "size": 8434,
+      "sha256": "ede99252b737a29eb1f05370956e2b842be161b6a661f1429155ac561653d029"
+    },
+    {
+      "path": "src/components/ui/empty.tsx",
+      "size": 2406,
+      "sha256": "c0b612929b15fd498b984d8d98d1b082a3eb294be5aa8eb9cb53b67cf152f465"
+    },
+    {
+      "path": "src/components/ui/field.tsx",
+      "size": 6057,
+      "sha256": "f093424ca5eadf43d46b020ed780aee7aa5f6d90d0b48fb50c031e3d7b0528c7"
+    },
+    {
+      "path": "src/components/ui/form.tsx",
+      "size": 3801,
+      "sha256": "0157362d572713567d989b726277879e75c60c24684ade4aef854867dc2fac48"
+    },
+    {
+      "path": "src/components/ui/hover-card.tsx",
+      "size": 1525,
+      "sha256": "bdfe831708e7de6b9fbb14d8fe5af5a0985f67cff3c2b5755b4b570c3b4e7ad5"
+    },
+    {
+      "path": "src/components/ui/input-group.tsx",
+      "size": 5066,
+      "sha256": "f62f2be2ad4c2c7711e7b25b0d6c03572f7871cb4022e9f4f6860dcd77dd9e57"
+    },
+    {
+      "path": "src/components/ui/input-otp.tsx",
+      "size": 2253,
+      "sha256": "45fc7fed882aa5024d8eea52d9b392d13b1d80f2b7f846365bc2586e3d16253d"
+    },
+    {
+      "path": "src/components/ui/input.tsx",
+      "size": 2742,
+      "sha256": "31629c814cd585b4c0a0a43e6efe141bc9a6b9a020c6ea66435fa3ef036c3642"
+    },
+    {
+      "path": "src/components/ui/item.tsx",
+      "size": 4513,
+      "sha256": "89f2ed48c2270064d63e0a40f755c1da14e99e7db46bceac56d6dee7b45b8798"
+    },
+    {
+      "path": "src/components/ui/kbd.tsx",
+      "size": 866,
+      "sha256": "4f8f3e521b2b007643b8a2c8f86cf547bd87e703dc2bed067083ca48f901d6ad"
+    },
+    {
+      "path": "src/components/ui/label.tsx",
+      "size": 602,
+      "sha256": "7fdad17d8e83912ad0cfc372c551a901ab98523ef17c0792a17c592a147db732"
+    },
+    {
+      "path": "src/components/ui/menubar.tsx",
+      "size": 8405,
+      "sha256": "53fb1c058fabaf0cfb3fb2cfdb9b17ccc8762376d62cc011150d919209b82c1a"
+    },
+    {
+      "path": "src/components/ui/navigation-menu.tsx",
+      "size": 6680,
+      "sha256": "aafccbe2b05d9f80b7d007301b51aaede4692efc468304c5fb11b21cd0c0ef43"
+    },
+    {
+      "path": "src/components/ui/pagination.tsx",
+      "size": 2726,
+      "sha256": "8f0d822b4688eb131e37fbf2330e19b269ab6487583be3249b98f3b68bb07928"
+    },
+    {
+      "path": "src/components/ui/popover.tsx",
+      "size": 1629,
+      "sha256": "5e7bec05904d9091a7b53963f5b49660bf3564b02a057ef8640ab6855d6e32fd"
+    },
+    {
+      "path": "src/components/ui/progress.tsx",
+      "size": 731,
+      "sha256": "2297e3c13d5b2a04a9164c3900c8cae2e477c07ebed35c4bbda98d1232ab7b7e"
+    },
+    {
+      "path": "src/components/ui/radio-group.tsx",
+      "size": 1459,
+      "sha256": "025f03d81d4e304eb27d94e6517f37072a3941df8f8603ac55cfb42b17cd99ef"
+    },
+    {
+      "path": "src/components/ui/resizable.tsx",
+      "size": 2023,
+      "sha256": "52e1027a4b4a5f70f0479f69fe40046dfa112952b7e568292727e1618348ee80"
+    },
+    {
+      "path": "src/components/ui/scroll-area.tsx",
+      "size": 1637,
+      "sha256": "793c5d69e6e5ce8bcbe453b8834d53f3a90839fc8e8e1f9fe5f77e7626566677"
+    },
+    {
+      "path": "src/components/ui/select.tsx",
+      "size": 6297,
+      "sha256": "40945665ec8363e55ae38f26115ee763cbc5548bed585eed569d406cbc4b7a75"
+    },
+    {
+      "path": "src/components/ui/separator.tsx",
+      "size": 690,
+      "sha256": "23bbf3f74d01f55533f6f22ebbc2b299137421e07896cb7af21245756a10c27e"
+    },
+    {
+      "path": "src/components/ui/sheet.tsx",
+      "size": 4107,
+      "sha256": "ab22e38f2cf312a31a84fb91f7e912f0da66e809f6e1ae675ec6cf0c8ec0ba61"
+    },
+    {
+      "path": "src/components/ui/sidebar.tsx",
+      "size": 21947,
+      "sha256": "476d79a6ecc015e4dbfbc76aad0c8680b3e81716f5a9366f97f8219695a27e70"
+    },
+    {
+      "path": "src/components/ui/skeleton.tsx",
+      "size": 279,
+      "sha256": "1f75b999a5ad2f65e8fb807faa2b3fccef9eb333996fb4c9030575dac7393091"
+    },
+    {
+      "path": "src/components/ui/slider.tsx",
+      "size": 1988,
+      "sha256": "9c458646597836916678a9bce2f3064d4d5cdb0c65d32d92bc71f57d7569fb6b"
+    },
+    {
+      "path": "src/components/ui/sonner.tsx",
+      "size": 561,
+      "sha256": "a65fe9ded89363ec546f28401a26caec1a3aa38c52259eb829cfa33723dbe3a5"
+    },
+    {
+      "path": "src/components/ui/spinner.tsx",
+      "size": 335,
+      "sha256": "ecd836d476573adb4403747c3457339276805433c20eacf3408303b76ec283ff"
+    },
+    {
+      "path": "src/components/ui/switch.tsx",
+      "size": 1168,
+      "sha256": "688cccb52220e05f6770fb5e8296375f2a784bcf6585eb26a721a9f29361ab60"
+    },
+    {
+      "path": "src/components/ui/table.tsx",
+      "size": 2445,
+      "sha256": "085566291cf03c9fea590aa9b77339feebf04cf8ce23494a3667f84bf4811e29"
+    },
+    {
+      "path": "src/components/ui/tabs.tsx",
+      "size": 1963,
+      "sha256": "394b62295cee5185e858bcabfafcd5a7287910944c962fbd9c1c06444b22cedb"
+    },
+    {
+      "path": "src/components/ui/textarea.tsx",
+      "size": 2627,
+      "sha256": "3b4d8ddff604ece6c52309a21a6b352af4701e96bcb9d3596b372fe983e8604a"
+    },
+    {
+      "path": "src/components/ui/toggle-group.tsx",
+      "size": 1936,
+      "sha256": "92e7640e30c4ae3ffd775e9a3d845327c26d9ce0f9f39555c2e7cfc2c8671c4d"
+    },
+    {
+      "path": "src/components/ui/toggle.tsx",
+      "size": 1563,
+      "sha256": "a922c5e0534b9fd556ff8a8b56e25f7d24544be6050472cdd1ea003b8a0f3e47"
+    },
+    {
+      "path": "src/components/ui/tooltip.tsx",
+      "size": 1886,
+      "sha256": "6f0c581e2018d676e43c0b4b5aeb62d3fe68e65907cf748548208d75ac212677"
+    },
+    {
+      "path": "src/contexts/AccessibilityContext.tsx",
+      "size": 4867,
+      "sha256": "c167753176b2ec84a7864b880ac9aa9e03505edf59ea656309510ce9abaee7bb"
+    },
+    {
+      "path": "src/db/schema.ts",
+      "size": 2628,
+      "sha256": "f075c43a17b1658d42ff6787068f992e71f7707ea9d7464d86cddcedc5d45a82"
+    },
+    {
+      "path": "src/env.d.ts",
+      "size": 322,
+      "sha256": "3a142cbda78660f4c69c70e1b3b17382c904c1e6e5271061b82fc1f1c0f1dcd1"
+    },
+    {
+      "path": "src/hooks/useAccessibleReadAloud.ts",
+      "size": 12238,
+      "sha256": "c8ce8214526e5bc180dd4a9977fd6456231886e5764e7c5914a128bbe1e802a5"
+    },
+    {
+      "path": "src/hooks/useComposition.ts",
+      "size": 2333,
+      "sha256": "674c515075a2f318d4ec2291313ba552488de0b2c1aac7f36f3d71c4e34d434e"
+    },
+    {
+      "path": "src/hooks/useCropDialogViewport.ts",
+      "size": 4867,
+      "sha256": "27d001e1b8cdf6945bb075f778fb6ea60a2eb6d07748087b11bb8fa910baba80"
+    },
+    {
+      "path": "src/hooks/useMathRecognition.ts",
+      "size": 6881,
+      "sha256": "798ec4186732d5b1f358bd8f7f872862a6b0c878fc9f227f4487ecbeab39582b"
+    },
+    {
+      "path": "src/hooks/useMobile.tsx",
+      "size": 584,
+      "sha256": "464e778a9da49481e3c6dac4f92ff589e01349b33063a74c45435cfeed81e1c0"
+    },
+    {
+      "path": "src/hooks/usePersistFn.ts",
+      "size": 471,
+      "sha256": "60cc14f39a3f8b212d7baf4beeaf35f81e09a7c78e4154bcca3477e010879511"
+    },
+    {
+      "path": "src/hooks/useRecorder.ts",
+      "size": 10075,
+      "sha256": "5be2a19fa7e31a181f82270e828840abee8edbfc3040897a7946b16265f693ff"
+    },
+    {
+      "path": "src/lib/ai.server.ts",
+      "size": 6945,
+      "sha256": "db905a6ad9b3640f64f9adac57d6bc71027a365ba39cbbc732c105f024181abe"
+    },
+    {
+      "path": "src/lib/aiRateLimit.server.ts",
+      "size": 2460,
+      "sha256": "8c4bf37e6f75010d849c5331c357e5580f9d4e7a9a1ed5fe2c6272120521eded"
+    },
+    {
+      "path": "src/lib/aiRequest.ts",
+      "size": 2690,
+      "sha256": "e19df4e2c7c47a987b87c397d737a8d1cdff64986ef76a38cd8dddebc9af7032"
+    },
+    {
+      "path": "src/lib/algebraicRoots.ts",
+      "size": 11150,
+      "sha256": "7b4a62da915756990684a4fc02007a940b4a8f7635e379d82da9e70d6c2a19fe"
+    },
+    {
+      "path": "src/lib/ampliamento3.test-run.ts",
+      "size": 4768,
+      "sha256": "637447330ec9b2d511ef9e5b44e6f3be515257d79dfca3932d9c375403fe6e9a"
+    },
+    {
+      "path": "src/lib/appInfo.ts",
+      "size": 324,
+      "sha256": "37b0c10a03c10c8a40d10bc29fcd39afc7eeca6d014e817fb62b919217af6117"
+    },
+    {
+      "path": "src/lib/appNotationLatex.ts",
+      "size": 17887,
+      "sha256": "f2cf68cfc8ce81ecdb1bd67ecb5e5e117da27ed57679b6579643fda12c57b82a"
+    },
+    {
+      "path": "src/lib/auth-client.ts",
+      "size": 101,
+      "sha256": "6d024b578512f4b74d704ed12c67aeb3384678b5ceaa9d335de2a7c85563fd57"
+    },
+    {
+      "path": "src/lib/auth.server.ts",
+      "size": 3235,
+      "sha256": "5cff30622407e92fc5b6db6bb5c7ca294aebabe55ad3bbb825b4d572a590d3f2"
+    },
+    {
+      "path": "src/lib/boxInlineFormulas.ts",
+      "size": 3529,
+      "sha256": "03835680dd55024bd312e8c8c0ac437616330b168bb673dccd45d1422d8a48c8"
+    },
+    {
+      "path": "src/lib/bracketProfile.ts",
+      "size": 19982,
+      "sha256": "b5c29089f7cd7573a9fcb16806cba5148e755383cbce10db5b4184d41a9ff6f9"
+    },
+    {
+      "path": "src/lib/choiceOrdering.ts",
+      "size": 1440,
+      "sha256": "ecb130ca98c5294463ec8d777f583623a5ee1217dcb0e81f26f63791fb392afd"
+    },
+    {
+      "path": "src/lib/complexBinomials.ts",
+      "size": 4582,
+      "sha256": "057ffb2694e704b398608c8ac376aa8d1777d918c21169132cb18bbffb69d278"
+    },
+    {
+      "path": "src/lib/composeLatex.ts",
+      "size": 18211,
+      "sha256": "767a5a1719ef296161c1c4eb2831515a229c1223dd6875c1b5531baabf0228f7"
+    },
+    {
+      "path": "src/lib/cropBox.ts",
+      "size": 2105,
+      "sha256": "89cf51024d1a24aabe68b7daf115af7c11e28e480130c8e3b7740ae25105e8b7"
+    },
+    {
+      "path": "src/lib/db.server.ts",
+      "size": 1152,
+      "sha256": "57b62be247cac95a208e84a423c454ad4e895dfc2f13fc3cf95d7a7e7a4da44f"
+    },
+    {
+      "path": "src/lib/dbRender.server.ts",
+      "size": 1016,
+      "sha256": "bcd4ab614079426349e6ea7ce4269f3456154b4d82d6b019598bb5474ea82750"
+    },
+    {
+      "path": "src/lib/dotSigns.ts",
+      "size": 20356,
+      "sha256": "599cdac734e9af571ac57c26ce54f29e46b48902441c980757002c0d823b77f4"
+    },
+    {
+      "path": "src/lib/equationAI.server.ts",
+      "size": 8212,
+      "sha256": "6bbd05a40c9458217fdf5b7ffcece84ce5f4f90aba77a3b8dc64aea8909dca3b"
+    },
+    {
+      "path": "src/lib/equationNotationLatex.ts",
+      "size": 2733,
+      "sha256": "8e9025454a6e5a995b1b63b4560fab5c6aa78429579ff4ae5c69343cda7ff70e"
+    },
+    {
+      "path": "src/lib/equationPdf.ts",
+      "size": 11961,
+      "sha256": "3dfecfe323af0b86c9195d815dbd4250955968def6d5edc70c26789fc5f1cd81"
+    },
+    {
+      "path": "src/lib/equationPdfDoc.ts",
+      "size": 38761,
+      "sha256": "9b688cdea6ce4af19cdb05867cf7862ac4a6d8247681787ebb02006fe53982bb"
+    },
+    {
+      "path": "src/lib/equationPreBoxPill.ts",
+      "size": 43861,
+      "sha256": "1e38f923147cce43a64c816c70065d0568a811fe70b91d50460649316f759808"
+    },
+    {
+      "path": "src/lib/equationProgress.ts",
+      "size": 13085,
+      "sha256": "5b479ef6475ca097375a1bc89c6199925f072d6a744c24b003c7ae2cfc62328b"
+    },
+    {
+      "path": "src/lib/equazioni.test-run.ts",
+      "size": 2036,
+      "sha256": "d6672d2f971ce706b1b3f8af58ad8c8abc4af8f5ed33c8a282a044916c87481a"
+    },
+    {
+      "path": "src/lib/equazioni.ts",
+      "size": 220702,
+      "sha256": "a1d04868edff9d92673ddbf696291d24944be988dc0736d4ecbba94ade7422ed"
+    },
+    {
+      "path": "src/lib/espressioni.ts",
+      "size": 180702,
+      "sha256": "68c02bd4b4397ee78d14760f3114211334eafb2a00c233fb92c0595a07e668f0"
+    },
+    {
+      "path": "src/lib/exprOcr.ts",
+      "size": 15124,
+      "sha256": "98ac83ecc4619310c244d9c44e41225ae27ba5169dfda6f694233900d307a468"
+    },
+    {
+      "path": "src/lib/extendedSystems.ts",
+      "size": 14830,
+      "sha256": "e3ecf4b80f3c127b3604aadb92496e89dddb9abe464525c62e1669ecf30cfb28"
+    },
+    {
+      "path": "src/lib/factoredParametric.ts",
+      "size": 10448,
+      "sha256": "01f09b65e3048195244f47ca24bd75924b0fb0ddb18c346b929808e854f4834c"
+    },
+    {
+      "path": "src/lib/fracDots.ts",
+      "size": 2260,
+      "sha256": "fd6c1b88d3b03432374caa1650a12953a7a021441cc897d90e482981c7f945ed"
+    },
+    {
+      "path": "src/lib/fractionSumAnswer.ts",
+      "size": 2032,
+      "sha256": "67532e86fc6e1c6721b5be51f751f2b593c153aba3f3790d8b0521a9343211de"
+    },
+    {
+      "path": "src/lib/freeBranch.ts",
+      "size": 12501,
+      "sha256": "2523f9cc7573a9cb94ee08ea4406f77f8c52b5b2a9809dc27218c6f137650160"
+    },
+    {
+      "path": "src/lib/gapClose.ts",
+      "size": 3827,
+      "sha256": "589bad981f73a1d27d19d8699ba62cf62873098b0649928405bdbe41a91994fc"
+    },
+    {
+      "path": "src/lib/gaussianGeneralSystems.ts",
+      "size": 10131,
+      "sha256": "80e9655f4d1d877beb0196209248c4fbfe5bd8799d2b4f8ff9d8aa531d7be0e1"
+    },
+    {
+      "path": "src/lib/gaussianSystems.ts",
+      "size": 13565,
+      "sha256": "c36c5a170ef3996991b1330247f08e244f1e1b13b4bfe9adb8b45e6172716202"
+    },
+    {
+      "path": "src/lib/generalPolynomial.ts",
+      "size": 5797,
+      "sha256": "cb173c25fb6705271fe52ea933a3fed722255377230813469a4a204a3040ba1e"
+    },
+    {
+      "path": "src/lib/glyphScale.ts",
+      "size": 6970,
+      "sha256": "7944c4703edba1f654092bb7e4e3fa937cb8421587c4fb646fe1f0aa790ab76c"
+    },
+    {
+      "path": "src/lib/guidedFractionSums.ts",
+      "size": 12592,
+      "sha256": "0f085c85918d9aeeafaa85ea7fab6c6d07fd7ea6ebdb3ca99a42ce8dab7c6c7b"
+    },
+    {
+      "path": "src/lib/guidedNormalization.ts",
+      "size": 34668,
+      "sha256": "d10e11357035bd4f32038994021f6e380e8755416308ff7730e4b228badaf5e8"
+    },
+    {
+      "path": "src/lib/guidedPolynomialDivision.ts",
+      "size": 22141,
+      "sha256": "706386b99bc04629ee2d3dbaf455a23cd5b2619e3893479a38e7354df8bb0b13"
+    },
+    {
+      "path": "src/lib/guidedProducts.ts",
+      "size": 25758,
+      "sha256": "ae99fd4ae2d221fe6541985b32644852f4924260838520077693f6b6bc6df29d"
+    },
+    {
+      "path": "src/lib/handwritingInk.ts",
+      "size": 11053,
+      "sha256": "1764309e5e7ba38656af516a992c6d28ca25211e7c675ec41710201fbb12ba4e"
+    },
+    {
+      "path": "src/lib/handwritingPrompt.ts",
+      "size": 2239,
+      "sha256": "784e171308c0903baf2f5e9f7aef65d9e11dbf9a3bfced18cadc93a46cfc8e65"
+    },
+    {
+      "path": "src/lib/heightSync.ts",
+      "size": 5145,
+      "sha256": "99651cc76a6c7850c3eeb43aa821a92b5696f49ed0aff0295d8ccee0f73671e9"
+    },
+    {
+      "path": "src/lib/imagePrep.ts",
+      "size": 8742,
+      "sha256": "7c0719f283555089e005b913f6c1b4fc4e5a766601d91f0264db8e1d3308df53"
+    },
+    {
+      "path": "src/lib/inkContext.ts",
+      "size": 9685,
+      "sha256": "d6399c3d18e9c212f32f65ba4b72b7e5629f63c970b4ca0a249bf105c5a16ec1"
+    },
+    {
+      "path": "src/lib/inkSigns.ts",
+      "size": 64579,
+      "sha256": "5324ebe02c6fca69702b94c9855bc34f7c3406466febbacc679eb46a23f4acf9"
+    },
+    {
+      "path": "src/lib/keyboardAnswer.ts",
+      "size": 1100,
+      "sha256": "c8243c3fe9b84aeb70137f9c19e3a3515cf3a7deebca47f6cec5e071d01e9f11"
+    },
+    {
+      "path": "src/lib/keyboardNotation.ts",
+      "size": 17942,
+      "sha256": "ebe0b998807833810e762a9cfd03981b36895e500167503100a1b04dfa97a4e9"
+    },
+    {
+      "path": "src/lib/latexState.ts",
+      "size": 2234,
+      "sha256": "08b8cc7fc204e61c2f8815671fd4887bc44c4ac6f458b6570b1e8dabc4bc326e"
+    },
+    {
+      "path": "src/lib/latexWrap.ts",
+      "size": 6288,
+      "sha256": "f40aa500c3450509805a15b630660adafb18215fe960f46be2176ffd12d56eac"
+    },
+    {
+      "path": "src/lib/mathSpeech.ts",
+      "size": 20383,
+      "sha256": "8ec4511dd4a63224befaa72efa0c23fa8c93349af6df4037ae3b1ad5cb2a5f41"
+    },
+    {
+      "path": "src/lib/monomialAnswer.ts",
+      "size": 3567,
+      "sha256": "7205cfbd85bf4324800dc33c21258de583a65f6630f6604463d84dd0583fb5c3"
+    },
+    {
+      "path": "src/lib/nonlinearParametric.ts",
+      "size": 7856,
+      "sha256": "3e6bc698978aae62f4f38fdd02e357fe8e8f42e4f459ce22d1a603ff0dd5f132"
+    },
+    {
+      "path": "src/lib/numericClearing.ts",
+      "size": 18249,
+      "sha256": "0935aa706f0629042a18da0aeb94a72abc2e95bc46781f62688d949948e85aa6"
+    },
+    {
+      "path": "src/lib/numericComplexHigher.ts",
+      "size": 127120,
+      "sha256": "361726d21928e7b94cee2542c281b0c2b89abad7b1dc47b535b16a315f70283f"
+    },
+    {
+      "path": "src/lib/numericExercise.ts",
+      "size": 33759,
+      "sha256": "0fb797a7eb5980dfe1dcc60b01510d07791fb3f398344e0256c5a792177e49f6"
+    },
+    {
+      "path": "src/lib/numericFourthYear.ts",
+      "size": 110924,
+      "sha256": "f8eec13f34312ddee2750a459daacdef053524983d98c195b60273a890ed050f"
+    },
+    {
+      "path": "src/lib/numericLateClearing.ts",
+      "size": 10923,
+      "sha256": "3cb39e2332ffb8add75f5542f4905c2dfbe46fcc90c90f0bf1880a39f73538fd"
+    },
+    {
+      "path": "src/lib/numericLinearSystems.ts",
+      "size": 11011,
+      "sha256": "35ed81bd17991fd903313a338cdd67d8445dad1e7db83852dddef63078334fd1"
+    },
+    {
+      "path": "src/lib/numericSubstitution.ts",
+      "size": 42451,
+      "sha256": "c0968a02f7013a06e9fa7032aad02201cbc1c0d738a944db2bddacd490f71a69"
+    },
+    {
+      "path": "src/lib/numericSystems.ts",
+      "size": 16305,
+      "sha256": "0dd633494193051ba88e80c9a9d63b496e5f09cfe37d79b99dd86326aec0423a"
+    },
+    {
+      "path": "src/lib/numericThreeSubstitution.ts",
+      "size": 18858,
+      "sha256": "b34867dc141317070dfc9d6f8189491543ab654b8abdce130672a2af9f5df743"
+    },
+    {
+      "path": "src/lib/numericThreeSystems.ts",
+      "size": 7405,
+      "sha256": "c9fdd5bd20f304320b57aa942b2bccde3ef0f667eca37b9e393fe24302066f54"
+    },
+    {
+      "path": "src/lib/numericTrace.ts",
+      "size": 15170,
+      "sha256": "0e71ddff9133acecf86bb0a3ab2e57b9fdd2e86fb3a4046deb09e7b7cf785204"
+    },
+    {
+      "path": "src/lib/nuove-famiglie.test-run.ts",
+      "size": 3873,
+      "sha256": "57144fd8945684489684ed24a8755857e45f41f1a618284a6b5b95421b5e1a7a"
+    },
+    {
+      "path": "src/lib/ocrGeometry.ts",
+      "size": 11659,
+      "sha256": "29216f3bd2ebff3354a34db636c014854eec33cc3373895d3ca7a79b194dfce0"
+    },
+    {
+      "path": "src/lib/ocrReconcile.ts",
+      "size": 36310,
+      "sha256": "5fdcf299a536ed66c217b62af953c02e86b9ed5dca584993c1e0eda35dc59dbe"
+    },
+    {
+      "path": "src/lib/origin.ts",
+      "size": 1653,
+      "sha256": "1bea25c0c3a11c449f7dd504f4cc4a737ff3e34ef3b898043efb36b9dbab5f7e"
+    },
+    {
+      "path": "src/lib/parametricEquations.ts",
+      "size": 14133,
+      "sha256": "7102ac2f345112579a018b3f4a64addd3731c53a90ebe1d6f1cf946c534ad68d"
+    },
+    {
+      "path": "src/lib/parametricFunctions.ts",
+      "size": 8910,
+      "sha256": "3f679727bc8d5fa7cfbe1311a7522a0605c443e2ee2f1206368dfdf9c42df5c1"
+    },
+    {
+      "path": "src/lib/periodicNotation.ts",
+      "size": 2709,
+      "sha256": "09fe157bf5f80cacb9b2a28e04ce527dd090041d095982af76b49288dbadf36c"
+    },
+    {
+      "path": "src/lib/photoFractions.ts",
+      "size": 20300,
+      "sha256": "618b500b6afb50a44d385f7c0030a56efe873885912842c49583946e53a06a3e"
+    },
+    {
+      "path": "src/lib/photoTranscription.ts",
+      "size": 3558,
+      "sha256": "60bfac56dad11698610e2e2b367a1fb3a5a59134f82587acebe0b08f8a58a5f9"
+    },
+    {
+      "path": "src/lib/plusSigns.ts",
+      "size": 3281,
+      "sha256": "0a3312e88c645684b6b78549ff2a9e62ca6d47f9ea58d156087471a706ca9e59"
+    },
+    {
+      "path": "src/lib/polynomialAnswer.ts",
+      "size": 799,
+      "sha256": "fdb4d55a0e6a5cbf8dfcb47fafbf587dd32d3d3360eb911615ba5112082c4887"
+    },
+    {
+      "path": "src/lib/powerSubstitution.ts",
+      "size": 38959,
+      "sha256": "f9302bd2ddff7c75279c19fa76c1234595cfca9ee1ffca9836c16a485fcd35c1"
+    },
+    {
+      "path": "src/lib/printedBracket.ts",
+      "size": 7332,
+      "sha256": "959286ccd0c4ffd1cdb1603d0fbfe617c996f2405319bc90f01119cb48504659"
+    },
+    {
+      "path": "src/lib/progressione-ampliamento.test-run.ts",
+      "size": 6840,
+      "sha256": "d85376a0897f572733c1423f116e29ba65460ca4066c1f50502fe1a28ac951ba"
+    },
+    {
+      "path": "src/lib/quadraticCoefficientGuide.ts",
+      "size": 1954,
+      "sha256": "22e752f70aa5c5feeca4647b983724090ff8baf2d2c64c000da6b6193ecb7779"
+    },
+    {
+      "path": "src/lib/quadraticSystems.ts",
+      "size": 31563,
+      "sha256": "646ab9d94cf4127faf9efd6671718fc88645063efedfd9e0f555868b5731b401"
+    },
+    {
+      "path": "src/lib/radicalEquations.ts",
+      "size": 57923,
+      "sha256": "03270486c88ac17fac0e6e0876f5fdc3ad1ebedd25cb2b3fde04a9111556f78e"
+    },
+    {
+      "path": "src/lib/readAloud.ts",
+      "size": 22915,
+      "sha256": "9d97ff59e1f2a2a10883bbbb3d693b3147bbb23473ab425808de8485395fdcc4"
+    },
+    {
+      "path": "src/lib/recognizePiece.ts",
+      "size": 3450,
+      "sha256": "727f35c65b7ce302345ddbf451d7ef29d863504ceaabfab69d04abd8a30f6dfe"
+    },
+    {
+      "path": "src/lib/recognizePipeline.ts",
+      "size": 26308,
+      "sha256": "5d016b629179e5bdbe259aef4815aca11d3d938be9d58ad26114b604ed67dbfb"
+    },
+    {
+      "path": "src/lib/renderEnv.server.ts",
+      "size": 555,
+      "sha256": "c7529fd263dba11c07a0bb239608e17f76cd849c49f3803de91c8f923b6b663a"
+    },
+    {
+      "path": "src/lib/renderRequest.server.ts",
+      "size": 873,
+      "sha256": "2c13711be7d0a91e7dda7c0cac3e69a508d0778af548eae1d32e84e2aca52cc1"
+    },
+    {
+      "path": "src/lib/ripresaCalcolo.ts",
+      "size": 4439,
+      "sha256": "b8f142bed26590344672e263c8605b7f6efa8160d15d3ba37b5c632bc11875ec"
+    },
+    {
+      "path": "src/lib/ruffiniSchema.ts",
+      "size": 21316,
+      "sha256": "04e8a196b8b59b483ffdddfd08c8c74d5f56e549fa82c2691a2ac1bec2be62ef"
+    },
+    {
+      "path": "src/lib/schoolMonomialNotation.ts",
+      "size": 2324,
+      "sha256": "7a7af573fe0e8ea1b1a4b82c2f1721bc860ff820d7327b0ad127118ba77f52d9"
+    },
+    {
+      "path": "src/lib/scomposizioni-quadratiche.test-run.ts",
+      "size": 3937,
+      "sha256": "22c500b28422683990c33d39fdbf85f67eabc1800d85f935d361dd6086fd17e1"
+    },
+    {
+      "path": "src/lib/session.server.ts",
+      "size": 1389,
+      "sha256": "6978907b39444b7ea8cbab96eeccd78f7d4928d210810f2db5fac31d26e0008b"
+    },
+    {
+      "path": "src/lib/session.ts",
+      "size": 547,
+      "sha256": "2fd65cbce94421a7c1f66e1c9b9b99d61a0f111750924a29b4a0e9952c088ae2"
+    },
+    {
+      "path": "src/lib/simplePolynomial.ts",
+      "size": 5702,
+      "sha256": "cb4059e5dded69d67f4a306e6a2bff20c4d759b1cbbaf7faa92513061f27234f"
+    },
+    {
+      "path": "src/lib/spokenEquation.ts",
+      "size": 8834,
+      "sha256": "182b67bcf0160c0db5855d29a10fbff7aced04850e4cb36882d82294687dddd3"
+    },
+    {
+      "path": "src/lib/squareBrackets.ts",
+      "size": 96342,
+      "sha256": "77d69c7a84fc706740f57a076fb7d8c5378e85dd6bedb06c75ca091de289628a"
+    },
+    {
+      "path": "src/lib/storage.server.ts",
+      "size": 3536,
+      "sha256": "1f4b8b7e78a4e1f9af4c17506fe4502d6e907e664320b721dace4acb57a4bc66"
+    },
+    {
+      "path": "src/lib/strokeRecorder.ts",
+      "size": 2498,
+      "sha256": "8e04ef4112658118782a047d3b66b08de804f6aa9f0bf4cfc95c84eb5aa385af"
+    },
+    {
+      "path": "src/lib/supScript.ts",
+      "size": 40010,
+      "sha256": "66d7f1c88d7a09bdc3990a35ab9bfaf88daf2738d730fe4eb12e484f722288ed"
+    },
+    {
+      "path": "src/lib/symbolicElementary.ts",
+      "size": 9588,
+      "sha256": "561dd89151c4ac2010a82039586e6c7b173c3eb49326cadaca553272726c5364"
+    },
+    {
+      "path": "src/lib/symbolicRational.ts",
+      "size": 7266,
+      "sha256": "ad21c38669e2dec1568865ac9b0216feb8f8166ccf09a23bf266f8428f4c0fb8"
+    },
+    {
+      "path": "src/lib/systemPill.ts",
+      "size": 9874,
+      "sha256": "b7285a8a30c400e258374f0eabcc72c4528ef9d0a3c5aef83421dfd4c088a62a"
+    },
+    {
+      "path": "src/lib/triangularSystems.ts",
+      "size": 6257,
+      "sha256": "62538d80650c40a777b34043cd4d719cbb986cf4e04f6d011e0fe579a32b0760"
+    },
+    {
+      "path": "src/lib/triangularThreeSystems.ts",
+      "size": 7578,
+      "sha256": "9293a908aa49a5c4a8f07eb21d8ced2923d9bd8a40d5d91d480bc741d75ee70c"
+    },
+    {
+      "path": "src/lib/trigonometriche.test-run.ts",
+      "size": 2397,
+      "sha256": "83db3980ec74be66ac06ef9cb5ce8f4ebb8d3a15af40f84cd612781c620c521c"
+    },
+    {
+      "path": "src/lib/upload.ts",
+      "size": 633,
+      "sha256": "be89b30ea4b773486284532c5b49164e104da8d5796528dafe96bbf93ffa7bd9"
+    },
+    {
+      "path": "src/lib/utils.ts",
+      "size": 169,
+      "sha256": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+    },
+    {
+      "path": "src/photo-crop.css",
+      "size": 1927,
+      "sha256": "42600d670a361eaea5e881536a12c3d4ea622baf01f0a07a9b375781d6b7cc1e"
+    },
+    {
+      "path": "src/routeTree.gen.ts",
+      "size": 6578,
+      "sha256": "6cd8bd0ddb63aa0f1516eb01423de3a09daf4ba46158a6fc1077fc54dec5f051"
+    },
+    {
+      "path": "src/router.tsx",
+      "size": 237,
+      "sha256": "3d275c9916ff1cb78fe543c0b9bf05267862bae3f77d9dd72b2b7aa114c21e9f"
+    },
+    {
+      "path": "src/routes/__root.tsx",
+      "size": 1751,
+      "sha256": "bf97575345b01a712938670eeaa37f0596e75df43363210e10979d31189db101"
+    },
+    {
+      "path": "src/routes/api/ai/$action.ts",
+      "size": 5049,
+      "sha256": "dc89f61361b849b6c9585e9eaecc7eb52454a79999c5a42ff6a99c19dce1cfea"
+    },
+    {
+      "path": "src/routes/api/auth/$.ts",
+      "size": 595,
+      "sha256": "7bc1a7c7479637644caf2cf3e1e37381490714c33c20d3e2504ff862008948e3"
+    },
+    {
+      "path": "src/routes/api/share-pdf.ts",
+      "size": 4197,
+      "sha256": "2ff3be4dba73213383454e7d2cd8330c39d84cb9cae7c7991f11df08dc3e5fa2"
+    },
+    {
+      "path": "src/routes/api/upload.ts",
+      "size": 1882,
+      "sha256": "fd778f39a28b5689815f2ba8255866b5680f8011a00a5ce2c40b844aa579faa0"
+    },
+    {
+      "path": "src/routes/index.tsx",
+      "size": 397,
+      "sha256": "89da7449d5c0cfe3000846c267e0835e97c3acea94ef417f5af281d9ee84f011"
+    },
+    {
+      "path": "src/routes/login.tsx",
+      "size": 7221,
+      "sha256": "28e34978c28db118cddd7217e5d745177703bf71272535c475e25806ca7efaa3"
+    },
+    {
+      "path": "src/routes/robots[.]txt.ts",
+      "size": 549,
+      "sha256": "72283ac8374cd0b8ceb4241f4a0a2d621f02eb3a947f9d47082e4cc662e24dec"
+    },
+    {
+      "path": "src/routes/sitemap[.]xml.ts",
+      "size": 1261,
+      "sha256": "380698f9aba75ee0b3179fb3a903a0e1bf98023100c187b604e7813f8c000e59"
+    },
+    {
+      "path": "src/styles.css",
+      "size": 17289,
+      "sha256": "eac41a6b21e97da57d34d4c633c015e6750e64b5baae22b07ffe727c5413807b"
+    },
+    {
+      "path": "tests-ampliamento3-browser.cjs",
+      "size": 3690,
+      "sha256": "beea1a7e5162f2518141e3a0731195d91c14b41c170f5bb55017d723dc06402f"
+    },
+    {
+      "path": "tests-ampliamento3-data.ts",
+      "size": 431,
+      "sha256": "162492a081d262fb9e418d951b7e2d02f37a4d4b770300a96f9924ef140fa712"
+    },
+    {
+      "path": "tests-browser.cjs",
+      "size": 7951,
+      "sha256": "d7ba507aef490af80c59c2630ac52f08514e7bcff0d7ecb02086b2f731be5a56"
+    },
+    {
+      "path": "tests-dominio-quadratico.cjs",
+      "size": 1590,
+      "sha256": "f5324e1907abae67879c58117670546c1a32687829a63c4c261f5791077e5c8b"
+    },
+    {
+      "path": "tests-extended.cjs",
+      "size": 4606,
+      "sha256": "0c12c333d027218b795fde5c2020aa008a01e319168d69f4d1e316de13443420"
+    },
+    {
+      "path": "tests-input.cjs",
+      "size": 2650,
+      "sha256": "c03d903243731087e6e9f6ea8f5395135e2a1cbed6f19dd643faecff1e381539"
+    },
+    {
+      "path": "tests-nuove-scomposizioni.cjs",
+      "size": 4451,
+      "sha256": "963911d5eb4138e739bd6648ae0505572c7db9364951d1a37701a7808664ead1"
+    },
+    {
+      "path": "todo.md",
+      "size": 71538,
+      "sha256": "f389f270821f9b761a6769c1c30887b7b7dc28802d0a35b3d1e4004d771911fc"
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 512,
+      "sha256": "5565e669f7952515ab6ac0e7a98af43afbb109ff10d5bbf980e78fe768b8145f"
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 3106,
+      "sha256": "9e820f361cf2a2afbcad24e039b92dab6a5f98f15f2bd8270ae72a2c99329227"
+    },
+    {
+      "path": "vite.render.config.ts",
+      "size": 1782,
+      "sha256": "956803cb58d6f5c03a099615fd9b86e6339ed5721fd45d8c2df3e1b445594e23"
+    },
+    {
+      "path": "worker-configuration.d.ts",
+      "size": 626714,
+      "sha256": "4fc122aa3c6dcc2b3cc7c7c9d8abe88304c42188e9400e507409f4452bc3ef5e"
+    },
+    {
+      "path": "wrangler.jsonc",
+      "size": 254,
+      "sha256": "650a1ba13a82b7ace337234f63ff374d0e871ac5db99b31df9b17f479a534120"
+    }
+  ]
+}

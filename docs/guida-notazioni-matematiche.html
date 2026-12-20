@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Guida alla conversione delle notazioni matematiche</title>
+<meta name="description" content="Guida alla digitazione di equazioni e sistemi nel Calcolatrice metacognitiva per equazioni.">
+<style>
+@font-face { font-family:OpenDyslexic; src:url('../public/fonts/OpenDyslexic-Regular.ttf'); font-weight:400; }
+@font-face { font-family:OpenDyslexic; src:url('../public/fonts/OpenDyslexic-Bold.ttf'); font-weight:700; }
+@page { size:A4; margin:16mm 17mm 18mm;
+  @bottom-center { content:'Pagina ' counter(page) ' di ' counter(pages); font:9pt OpenDyslexic; color:#4e3328; } }
+* { box-sizing:border-box; }
+html { font-family:OpenDyslexic,sans-serif; color:#161616; }
+body { margin:0; font-size:11.5pt; line-height:1.45; }
+section.page { break-before:page; }
+section.page:first-of-type { break-before:auto; }
+h1,h2,h3 { color:#713717; break-after:avoid; line-height:1.3; }
+h1 { margin:0 0 2mm; font-size:17pt; text-align:center; }
+h2 { margin:0 0 3mm; font-size:15pt; }
+h3 { margin:3.5mm 0 1.5mm; font-size:12pt; }
+p { margin:0 0 2.7mm; }
+.small { font-size:9.5pt; }
+.subtitle { text-align:center; margin-bottom:4mm; }
+.box { padding:3mm 4mm; margin:2.5mm 0 3.5mm; border:1px solid #d9cbbb; border-radius:3mm; background:#fbf4e6; break-inside:avoid; }
+.box p:last-child { margin:0; }
+.table-title { margin:4mm 0 0; padding:2mm 3mm; font-size:12pt; font-weight:700; color:#121212; border:1px solid #b7cbd9; border-bottom:0; }
+.blue { background:#d9e9f5; border-color:#a9c7dc; }
+.orange { background:#f9e5cd; border-color:#dfb984; }
+.green { background:#deeedb; border-color:#b7d3b0; }
+.purple { background:#ede1f4; border-color:#cdb9da; }
+table { width:100%; border-collapse:collapse; margin:0 0 3mm; table-layout:fixed; font-size:10.5pt; line-height:1.37; }
+th,td { border:1px solid #c8c5c2; padding:2.1mm 2.5mm; text-align:left; vertical-align:middle; overflow-wrap:anywhere; }
+th { background:#f2f1ef; font-weight:700; }
+tr { break-inside:avoid; }
+code { color:#271c17; font-family:OpenDyslexic,sans-serif; font-size:1em; font-weight:700; overflow-wrap:anywhere; }
+.frac { display:inline-block; text-align:center; vertical-align:middle; line-height:1.15; margin:0 .1em; }
+.frac > span { display:block; padding:0 .16em; }
+.frac > span+span { border-top:.7pt solid #222; }
+.example { padding:2mm 3mm; margin:1.5mm 0 3mm; border-left:2mm solid #93664b; background:#fff; overflow-wrap:anywhere; }
+.list { margin:1mm 0 3mm; padding-left:6mm; }
+.list li { margin:0 0 2mm; }
+a { color:#713717; }
+</style>
+</head>
+<body>
+<section class="page" aria-labelledby="titolo">
+<h1 id="titolo">GUIDA ALLA CONVERSIONE<br>DELLE NOTAZIONI MATEMATICHE</h1>
+<p class="subtitle">Calcolatrice metacognitiva per equazioni<br><span class="small">Guida alla digitazione · 25 novembre 2026</span></p>
+<div class="box"><p>Scrivi nel campo <strong>NOTAZIONE DA TASTIERA</strong>. Controlla sempre quello che appare prima di continuare.</p></div>
+<div class="table-title blue">OPERAZIONI E SIMBOLI DI BASE</div>
+<table aria-label="Operazioni di base">
+<thead><tr><th scope="col" style="width:33%">Operazione</th><th scope="col" style="width:34%">Come si scrive</th><th scope="col" style="width:33%">Significato</th></tr></thead>
+<tbody>
+<tr><td>Somma</td><td><code>2+3</code></td><td>2 più 3</td></tr>
+<tr><td>Sottrazione</td><td><code>5-2</code></td><td>5 meno 2</td></tr>
+<tr><td>Moltiplicazione</td><td><code>2*3</code></td><td>Il segno <code>*</code> appare come ·</td></tr>
+<tr><td>Divisione</td><td><code>6:2</code> oppure <code>6/2</code></td><td><code>:</code> appare come ÷; <code>/</code> è una frazione</td></tr>
+<tr><td>Frazione</td><td><code>(3)/(4)</code></td><td><span class="frac" aria-label="tre quarti"><span>3</span><span>4</span></span> — 3 diviso 4</td></tr>
+</tbody></table>
+<h3>Parentesi e segno uguale</h3>
+<p>Le parentesi tengono insieme i pezzi. Per una frazione con più termini, scrivi <code>(x+1)/(x-1)</code>. I due membri di un’equazione si separano con <code>=</code>.</p>
+<p class="example"><code>2*x+1=5</code></p>
+</section>
+
+<section class="page" aria-labelledby="potenze">
+<h2 id="potenze">POTENZE E RADICI</h2>
+<p>Il simbolo <code>^</code> introduce l’esponente. Racchiudi tra parentesi un esponente formato da più parti.</p>
+<div class="table-title orange">RADICI: FORMATO CALCOLATRICE</div>
+<table aria-label="Potenze e radici">
+<thead><tr><th scope="col" style="width:37%">Che cosa vuoi scrivere</th><th scope="col" style="width:39%">Digita</th><th scope="col" style="width:24%">Esempio</th></tr></thead>
+<tbody>
+<tr><td>Potenza con esponente positivo</td><td><code>x^2</code></td><td>x al quadrato</td></tr>
+<tr><td>Esponente negativo</td><td><code>x^(-1)</code></td><td>1 diviso x</td></tr>
+<tr><td>Radice quadrata</td><td><code>(25)^(1/2)</code> oppure <code>(25)^(0.5)</code></td><td>√25</td></tr>
+<tr><td>Radice cubica</td><td><code>(27)^(1/3)</code></td><td>∛27</td></tr>
+<tr><td>Radice quarta</td><td><code>(16)^(1/4)</code></td><td>∜16</td></tr>
+<tr><td>Indice negativo</td><td><code>(27)^(-1/3)</code></td><td>1 diviso ∛27</td></tr>
+<tr><td>Radice di una frazione</td><td><code>(8/27)^(1/3)</code></td><td>∛(8/27)</td></tr>
+</tbody></table>
+<div class="box"><p>Per la radice quadrata puoi anche digitare <code>sqrt(x)</code>. Il formato generale <code>(A)^(1/n)</code> è un promemoria: al posto di <code>n</code> scrivi un indice intero numerico.</p></div>
+<p>Nei casi previsti gli indici ammessi vanno da <strong>−99 a −1</strong> e da <strong>1 a 99</strong>; lo zero è escluso. Per esempio:</p>
+<p class="example"><code>(x)^(1/99)=2</code> &nbsp; oppure &nbsp; <code>(x)^(-1/99)=2</code></p>
+</section>
+
+<section class="page" aria-labelledby="decimali">
+<h2 id="decimali">DECIMALI E PERIODICI</h2>
+<p>Il punto e la virgola possono indicare un numero decimale. L’app lo mostra con la virgola.</p>
+<div class="table-title purple">NUMERI DECIMALI E FRAZIONI GENERATRICI</div>
+<table aria-label="Decimali e frazioni equivalenti">
+<thead><tr><th scope="col" style="width:26%">Tipo</th><th scope="col" style="width:39%">Digita</th><th scope="col" style="width:35%">Frazione equivalente</th></tr></thead>
+<tbody>
+<tr><td>Decimale limitato</td><td><code>0.75</code> oppure <code>0,75</code></td><td><span class="frac" aria-label="tre quarti"><span>3</span><span>4</span></span></td></tr>
+<tr><td>Decimale limitato</td><td><code>1.25</code> oppure <code>1,25</code></td><td><span class="frac" aria-label="cinque quarti"><span>5</span><span>4</span></span></td></tr>
+<tr><td>Periodico semplice</td><td><code>0.3333...</code> oppure <code>0,3per</code></td><td><span class="frac" aria-label="un terzo"><span>1</span><span>3</span></span></td></tr>
+<tr><td>Periodico misto</td><td><code>0.1666...</code> oppure <code>0,1_6per</code></td><td><span class="frac" aria-label="un sesto"><span>1</span><span>6</span></span></td></tr>
+<tr><td>Periodico misto</td><td><code>0.4666...</code></td><td><span class="frac" aria-label="sette quindicesimi"><span>7</span><span>15</span></span></td></tr>
+<tr><td>Periodico misto</td><td><code>0.2333...</code></td><td><span class="frac" aria-label="sette trentesimi"><span>7</span><span>30</span></span></td></tr>
+</tbody></table>
+<div class="box"><p>Puoi scrivere direttamente la frazione generatrice, per esempio <code>1/3</code>. Il decimale limitato <code>0,333</code> non è uguale a <code>1/3</code>: per il periodo servono i puntini o il comando <code>per</code>.</p></div>
+<p>Quando il periodo è solo una parte del numero, il trattino basso separa l’antiperiodo: <code>0,1_6per</code> indica 0,1 seguito da 6 periodico.</p>
+</section>
+
+<section class="page" aria-labelledby="sistemi">
+<h2 id="sistemi">EQUAZIONI, SISTEMI E PARAMETRI</h2>
+<div class="table-title green">IL PUNTO E VIRGOLA NEI SISTEMI</div>
+<table aria-label="Scrittura delle equazioni e dei sistemi">
+<thead><tr><th scope="col" style="width:30%">Che cosa inserisci</th><th scope="col" style="width:70%">Digita</th></tr></thead>
+<tbody>
+<tr><td>Una equazione</td><td><code>x^2-5*x+6=0</code></td></tr>
+<tr><td>Sistema a due equazioni</td><td><code>x+2*y=0; x-y=-1</code></td></tr>
+<tr><td>Sistema in tre incognite</td><td><code>x+y+z=3; x-y=1; z=0</code></td></tr>
+<tr><td>Equazione con parametri: solo notazione</td><td><code>a*x^2+b*x+c=0</code></td></tr>
+<tr><td>Prodotto di fattori con parametri: solo notazione</td><td><code>(a*x+b)*(x-c)*(x-1)=0</code></td></tr>
+</tbody></table>
+<div class="box"><p><strong>Il punto e virgola ; separa le equazioni.</strong> Scrivilo tra una riga e la successiva: l’app mostrerà le equazioni su righe diverse, con la graffa.</p></div>
+<p>Gli esempi con lettere come <code>a</code>, <code>b</code> e <code>c</code> mostrano solo come si scrivono i parametri: il percorso guidato con parametri non è ancora disponibile. Puoi sostituirli con numeri.</p>
+<p>Apri <strong>TRASCRIZIONE AUDIO E CON TASTIERA</strong>, scrivi la notazione e controlla l’anteprima. Puoi aggiungerla come pezzo o costruire l’esercizio.</p>
+<p>Se una foto di un sistema è trascritta in modo incerto, usa la matita per correggere le righe e inserire <code>;</code> dove serve.</p>
+<h3>Reali e complessi</h3>
+<p>Scegli <strong>REALI</strong> oppure <strong>COMPLESSI</strong>. Nei casi previsti <code>i</code> indica l’unità immaginaria e <code>conj(x)</code> il coniugato. Per esempio, <code>x^2+1=0</code>, <code>x^3+8=0</code> e <code>x^2+2*conj(x)=0</code> si possono affrontare in modalità complessa.</p>
+</section>
+
+<section class="page" aria-labelledby="funzioni">
+<h2 id="funzioni">FUNZIONI E CONSIGLI PRATICI</h2>
+<div class="table-title blue">COMANDI DI ALCUNE FUNZIONI</div>
+<table aria-label="Comandi delle funzioni">
+<thead><tr><th scope="col" style="width:32%">Funzione</th><th scope="col" style="width:68%">Esempi da digitare</th></tr></thead>
+<tbody>
+<tr><td>Radice quadrata</td><td><code>sqrt(x)=2</code></td></tr>
+<tr><td>Valore assoluto</td><td><code>abs(x-2)=1</code> oppure <code>|x-2|=1</code></td></tr>
+<tr><td>Logaritmi</td><td><code>ln(x)=0</code>, <code>log2(x-1)+log2(x+1)=3</code>, <code>log10(x)=1</code></td></tr>
+<tr><td>Seno, coseno, tangente</td><td><code>sin(x)=1/2</code>, <code>sin^2(x)-1/4=0</code>, <code>sin(2*x+pi/3)=1/2</code></td></tr>
+<tr><td>Esponenziali e numero e</td><td><code>2^(x+1)=8</code>, <code>4^x=8</code>, <code>e^(2*x)-3*e^x+2=0</code></td></tr>
+</tbody></table>
+<p>Gli argomenti trigonometrici sono in <strong>radianti</strong> (usa <code>pi</code> per π). Sono accettate anche le abbreviazioni <code>sen</code>, <code>tg</code> e le potenze come <code>sin^2(x)</code> o <code>ln^2(x)</code>; la lettera <code>e</code> indica il numero di Nepero.</p>
+<div class="box"><p>Scrivere correttamente una notazione non garantisce che ogni esercizio sia risolvibile dall’app. La copertura è parziale: consulta il PDF <strong>TIPOLOGIE SUPPORTATE E LIMITI</strong>.</p></div>
+<h3>Prima di continuare</h3>
+<ul class="list">
+<li>Controlla segni, parentesi, potenze e denominatori nell’anteprima.</li>
+<li>Nei sistemi verifica che ogni equazione abbia il suo <code>=</code> e che le righe siano separate da <code>;</code>.</li>
+<li>Se la scrittura non è corretta, usa la tastiera o la matita per modificarla.</li>
+</ul>
+<p class="small">La guida descrive i comandi verificati nella versione corrente. In caso di dubbio chiedi aiuto all’insegnante.</p>
+</section>
+</body>
+</html>
+
